@@ -1,0 +1,3 @@
+{ "name": "fcw-match-centre", "private": true, "type": "module",
+  "scripts": { "collect": "node scraper/collect.mjs", "build": "python3 pipeline/build.py data/raw site/data.json" },
+  "dependencies": { "cheerio": "1.0.0", "playwright": "1.49.1" } }

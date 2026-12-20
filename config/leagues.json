@@ -1,0 +1,305 @@
+{
+ "club": "westlake",
+ "tgs": [
+  {
+   "code": "ECNL_G",
+   "org": 9,
+   "season": 80,
+   "event": 4272,
+   "flights": {
+    "U13": 40605,
+    "U14": 40606,
+    "U15": 40607,
+    "U16": 40608,
+    "U17": 40609,
+    "U19": 40610
+   }
+  },
+  {
+   "code": "ECNL_B",
+   "org": 12,
+   "season": 81,
+   "event": 4288,
+   "flights": {
+    "U13": 40545,
+    "U14": 40546,
+    "U15": 40547,
+    "U16": 40548,
+    "U17": 40549,
+    "U19": 40550
+   }
+  },
+  {
+   "code": "RLTX_G",
+   "org": 13,
+   "season": 82,
+   "event": 4317,
+   "flights": {
+    "U13": 41388,
+    "U14": 41389,
+    "U15": 41390,
+    "U16": 41391,
+    "U17": 41392,
+    "U19": 41393
+   }
+  },
+  {
+   "code": "RLTX_B",
+   "org": 16,
+   "season": 83,
+   "event": 4356,
+   "flights": {
+    "U13": 40743,
+    "U14": 40744,
+    "U15": 40745,
+    "U16": 40746,
+    "U17": 40747,
+    "U19": 40748
+   }
+  },
+  {
+   "code": "STX_G",
+   "org": 13,
+   "season": 82,
+   "event": 4260,
+   "flights": {
+    "U14": 41143,
+    "U15": 41144,
+    "U16": 41145,
+    "U17": 41146
+   }
+  },
+  {
+   "code": "STX_B",
+   "org": 16,
+   "season": 83,
+   "event": 4261,
+   "flights": {
+    "U14": 41134,
+    "U15": 41135,
+    "U16": 41136,
+    "U17": 41137
+   }
+  }
+ ],
+ "athleteone": [
+  {
+   "code": "STX_G",
+   "event": 4260,
+   "ages": [
+    "U13",
+    "U19"
+   ],
+   "onlyClub": true
+  },
+  {
+   "code": "STX_B",
+   "event": 4261,
+   "ages": [
+    "U13",
+    "U19"
+   ],
+   "onlyClub": true
+  },
+  {
+   "code": "PRE_B",
+   "event": 4331,
+   "onlyClub": true
+  },
+  {
+   "code": "PRESP_B",
+   "event": 4514,
+   "onlyClub": true
+  }
+ ],
+ "gotsport": [
+  {
+   "code": "N1",
+   "event": 54056,
+   "districts": true,
+   "onlyClub": true
+  },
+  {
+   "code": "WC",
+   "event": 55084,
+   "districts": false,
+   "onlyClub": true
+  }
+ ],
+ "ctx": {
+  "league": "1313-2331-16dc0785",
+  "season": "Fall 2026",
+  "divisions": [
+   17150,
+   17913,
+   17914,
+   17151,
+   17915,
+   17295,
+   17916,
+   17852,
+   17853,
+   17855,
+   17856,
+   17857,
+   17901,
+   17902,
+   17903,
+   17904,
+   17905,
+   17906
+  ]
+ },
+ "pending": {
+  "tournaments": "Use PlayMetrics team calendars only to discover events; read results from each event's own site"
+ },
+ "tgsEvents": {
+  "4399": {
+   "name": "STXCL Open Cup",
+   "kind": "tournament",
+   "place": "Round Rock, TX",
+   "dates": "Oct 10\u201311, 2026",
+   "groups": true
+  },
+  "4407": {
+   "name": "ECNL Girls Texas League Cup",
+   "kind": "league-cup",
+   "place": "Austin, TX",
+   "dates": "Aug 29 \u2013 Sep 13, 2026",
+   "groups": false
+  },
+  "4408": {
+   "name": "ECNL RL Girls Texas League Cup",
+   "kind": "league-cup",
+   "place": "Texas & Oklahoma",
+   "dates": "Aug 29 \u2013 Nov 1, 2026",
+   "groups": false
+  },
+  "4416": {
+   "name": "ECNL Boys Atlanta",
+   "kind": "showcase",
+   "place": "Georgia Sports Park, GA",
+   "dates": "Sep 11\u201313, 2026",
+   "groups": false
+  },
+  "4417": {
+   "name": "ECNL RL Boys St. Louis",
+   "kind": "showcase",
+   "place": "St. Louis, MO",
+   "dates": "Sep 11\u201313, 2026",
+   "groups": false
+  },
+  "4418": {
+   "name": "ECNL RL Girls St. Louis",
+   "kind": "showcase",
+   "place": "St. Louis, MO",
+   "dates": "Sep 11\u201313, 2026",
+   "groups": false
+  },
+  "4419": {
+   "name": "Pre-ECNL Girls Round Rock Friendlies",
+   "kind": "showcase",
+   "place": "Round Rock, TX",
+   "dates": "Oct 3\u20134, 2026",
+   "groups": false
+  },
+  "4426": {
+   "name": "ECNL Boys Texas Champions Cup",
+   "kind": "league-cup",
+   "place": "Texas",
+   "dates": "Feb \u2013 Mar 2027",
+   "groups": false
+  },
+  "4428": {
+   "name": "ECNL Girls Phoenix (Fall)",
+   "kind": "showcase",
+   "place": "Reach 11, Phoenix, AZ",
+   "dates": "Nov 13\u201315, 2026",
+   "groups": false
+  },
+  "4429": {
+   "name": "ECNL Boys Phoenix",
+   "kind": "showcase",
+   "place": "Phoenix & Scottsdale, AZ",
+   "dates": "Nov 20\u201322, 2026",
+   "groups": false
+  },
+  "4431": {
+   "name": "Pre-ECNL Girls Texas Cup",
+   "kind": "tournament",
+   "place": "Beacon Park, Melissa, TX",
+   "dates": "Nov 7\u20138, 2026",
+   "groups": true
+  },
+  "4437": {
+   "name": "Pre-ECNL Boys Texas Cup",
+   "kind": "tournament",
+   "place": "Beacon Park, Melissa, TX",
+   "dates": "Nov 7\u20138, 2026",
+   "groups": true
+  },
+  "4447": {
+   "name": "ECNL RL Boys Virginia",
+   "kind": "showcase",
+   "place": "Richmond, VA",
+   "dates": "Nov 20\u201322, 2026",
+   "groups": false
+  },
+  "4448": {
+   "name": "ECNL Boys South Carolina",
+   "kind": "showcase",
+   "place": "MESA, Greenville, SC",
+   "dates": "Dec 4\u20136, 2026",
+   "groups": false
+  },
+  "4449": {
+   "name": "ECNL RL Girls Arizona",
+   "kind": "showcase",
+   "place": "Kino Sports Complex, Tucson, AZ",
+   "dates": "Nov 13\u201315, 2026",
+   "groups": false
+  },
+  "4450": {
+   "name": "ECNL RL Boys Arizona",
+   "kind": "showcase",
+   "place": "Kino Sports Complex, Tucson, AZ",
+   "dates": "Nov 20\u201322, 2026",
+   "groups": false
+  },
+  "4451": {
+   "name": "ECNL RL Girls Florida (Fall)",
+   "kind": "showcase",
+   "place": "Naples, FL",
+   "dates": "Dec 4\u20136, 2026",
+   "groups": false
+  },
+  "4452": {
+   "name": "ECNL Girls Florida (Fall)",
+   "kind": "showcase",
+   "place": "Sanford, FL",
+   "dates": "Dec 5\u20137, 2026",
+   "groups": false
+  },
+  "4462": {
+   "name": "ECNL Girls Florida (Winter)",
+   "kind": "showcase",
+   "place": "Lakewood Ranch, FL",
+   "dates": "Jan 9\u201311, 2027",
+   "groups": false
+  }
+ },
+ "tgsEventScan": {
+  "from": 4380,
+  "to": 4600,
+  "skip": [
+   4260,
+   4261,
+   4272,
+   4288,
+   4317,
+   4331,
+   4356,
+   4514
+  ]
+ }
+}

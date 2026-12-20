@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FC Westlake Match Centre</title>
+<meta name="claude:search" content="A season tracker for FC Westlake youth soccer teams across ECNL, ECNL RL, STXCL, N1, Western Conference and Pre-ECNL leagues. Shows standings, results, upcoming games with win chances, combined club tables for the Texas conference, and promotion and relegation odds with the key remaining games. Navy and gold club colours with the club crest, like a pro club's match centre.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#1E4184;--deep:#032360;--sky:#A8C1EF;--gold:#9C8044;--sand:#E0C790;
+--bg:light-dark(#ffffff,#071a3f);--ink:light-dark(#0b1a36,#eef2fb);--soft:light-dark(#f2f5fb,#0d2552);--line:light-dark(#d9e1f0,#1f3a6e);--mute:light-dark(#4b5d7e,#a9b8d6);--acc:light-dark(#1E4184,#A8C1EF);--good:light-dark(#1a7a4c,#5fd39a);--bad:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lato,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.1;margin:0}
+h1{font-weight:800;font-size:clamp(30px,5vw,48px)}h2{font-weight:800;font-size:clamp(22px,3vw,30px)}h3{font-weight:600;font-size:18px}
+a{color:var(--acc)}button{font:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+table{border-collapse:collapse;width:100%;font-size:15px}th{font:600 12px Montserrat,sans-serif;color:var(--mute);text-align:left;padding:8px 6px;border-bottom:2px solid var(--line)}td{padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.me td{background:light-dark(#fbf5e6,#2a2a1c);font-weight:700}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-size:12px}.stack td:empty{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<style>
+header{background:var(--deep);color:#fff;position:sticky;top:0;z-index:5;border-bottom:3px solid var(--gold)}
+header .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap;padding-block:6px}
+header img{width:40px;height:40px}
+@media(max-width:700px){header{position:static}nav a{padding:8px 10px;font-size:13px}}
+header b{font:800 17px Montserrat,sans-serif;letter-spacing:.2px;margin-right:auto}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font:600 14px Montserrat,sans-serif;padding:10px 12px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
+nav a.on,nav a:hover{background:var(--navy);color:var(--sand)}
+nav a:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
+</style>
+<header><div class="wrap"><img src="logo.png" alt="FC Westlake crest"><b>FC Westlake Match Centre</b>
+<nav id="nav"><a href="#home">Teams</a><a href="#watch">Promotion &amp; relegation</a><a href="#clubs">Club tables</a><a href="#events">Tournaments</a><a href="#method">How it works</a></nav></div></header>
+
+<style>
+.hero{background:linear-gradient(160deg,var(--navy),var(--deep) 70%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center;padding-block:36px 40px}
+.hero p{color:#dfe6f5;max-width:60ch;margin:12px 0 0}
+.hero .crest{justify-self:center;width:min(300px,70%);filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
+.figs{display:flex;flex-wrap:wrap;gap:22px;margin-top:24px}
+.figs div{border-left:3px solid var(--gold);padding-left:12px}
+.figs b{display:block;font:800 30px Montserrat,sans-serif;color:var(--sand)}
+.figs span{font-size:14px;color:#cdd7ee}
+.sky{position:absolute;inset:auto 0 0 0;height:70px;opacity:.16;pointer-events:none}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .crest{width:150px;order:-1;justify-self:start}}
+</style>
+<section class="hero" id="hero"><svg class="sky" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path fill="#E0C790" d="M0 70V50h40V30h18v20h30V18h14v32h40V40h22V10h10v-8h6v8h10v60h30V36h24v34h40V24h16v-6h8v6h16v46h50V44h20V20h28v50h40V32h12V14h12v18h14v38h60V48h30V8h8V0h6v8h10v62h40V40h26v30h50V28h18v42h40V46h24V22h18v48h60V38h14V16h22v54h40V30h20v40h50V50h30v20z"/></svg>
+<div class="wrap"><div><h1 id="heroTitle">Every FC Westlake team, one table at a time</h1>
+<p id="heroText">Results and standings from the league websites, win chances for every upcoming game, combined club tables for the Texas conference and the promotion and relegation picture for STXCL and N1.</p>
+<div class="figs" id="figs"></div></div>
+<img class="crest" src="logo.png" alt=""></div></section>
+
+<style>
+main{padding-block:34px 60px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0}
+select,.btn{font:600 15px Montserrat,sans-serif;min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.btn{cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.card{display:block;text-decoration:none;color:inherit;background:var(--soft);border-radius:14px;padding:14px 16px;border:1px solid var(--line)}
+.card:hover{border-color:var(--gold)}
+.card .t{font:800 16px Montserrat,sans-serif}.card .s{font-size:13px;color:var(--mute)}
+.card .row{display:flex;justify-content:space-between;gap:10px;margin-top:10px;align-items:baseline}
+.pos{font:800 28px Montserrat,sans-serif;color:var(--acc)}
+.tag{display:inline-block;font:600 12px Montserrat,sans-serif;padding:3px 8px;border-radius:99px;background:var(--line);color:var(--ink);white-space:nowrap}
+.tag.red{background:var(--bad);color:#fff}.tag.gold{background:var(--gold);color:#fff}.tag.green{background:var(--good);color:#fff}
+.sec{margin-top:34px}.sec>h2{margin-bottom:6px}.lede{color:var(--mute);margin:4px 0 14px;max-width:75ch}
+.prob{display:flex;height:10px;border-radius:6px;overflow:hidden;background:var(--line);min-width:120px}
+.prob i{display:block}.pw{background:var(--navy)}.pd{background:var(--sky)}.pl{background:var(--gold)}
+:root[data-theme=dark] .pw{background:var(--sky)}:root[data-theme=dark] .pd{background:#5b6f96}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pw{background:var(--sky)}:root:not([data-theme=light]) .pd{background:#5b6f96}}
+.meter{height:12px;border-radius:6px;background:var(--line);overflow:hidden}.meter i{display:block;height:100%}
+.kg{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0;background:var(--soft)}
+.kg .o{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.stat{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}
+.stat div{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:120px}
+.stat b{display:block;font:800 24px Montserrat,sans-serif;color:var(--acc)}.stat span{font-size:13px;color:var(--mute)}
+.dist{display:flex;align-items:flex-end;gap:3px;height:70px}.dist i{flex:1;background:var(--navy);border-radius:3px 3px 0 0;min-height:2px}
+.dist i.cut{background:var(--bad)}.dist i.top{background:var(--gold)}
+.small{font-size:13px;color:var(--mute)}td.n.small{white-space:nowrap}
+.chip{display:inline-block;min-width:30px;text-align:center;font:600 12px Montserrat,sans-serif;padding:3px 6px;border-radius:6px;background:var(--soft);border:1px solid var(--line)}
+details.ev{border:1px solid var(--line);border-radius:12px;margin:10px 0;background:var(--soft)}
+details.ev>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 14px;align-items:center;padding:12px 14px;min-height:44px}
+details.ev>summary::-webkit-details-marker{display:none}
+details.ev>summary::before{content:'▸';color:var(--gold);margin-right:2px}details.ev[open]>summary::before{content:'▾'}
+details.ev>summary>span:first-child{flex:1 1 300px}
+details.ev .evr{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+details.ev>.scroll,details.ev>p,details.ev>details{padding:0 14px}details.ev>p{padding-bottom:10px;margin:8px 0 0}
+details.sub>summary{cursor:pointer;padding:8px 0;min-height:44px;display:flex;align-items:center}
+.note{background:light-dark(#fbf5e6,#22253a);border-left:4px solid var(--gold);padding:10px 14px;border-radius:8px;margin:12px 0;font-size:15px}
+footer{background:var(--deep);color:#cdd7ee;padding:24px 0;font-size:14px}footer a{color:var(--sand)}
+</style>
+<main class="wrap" id="app"><p>Loading league data…</p></main>
+<footer><div class="wrap" id="foot">Independent and unofficial. Results come from each league's own website; estimates are chances, not guarantees.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=x=>x==null?'–':(x<0.005?'<1%':x>0.995?'>99%':Math.round(x*100)+'%');
+const G={G:'Girls',B:'Boys'};
+let D,DIV={},FCW=[],EVT={};
+const day=iso=>{const[y,m,d]=iso.split('-').map(Number);return new Date(y,m-1,d)};
+const fd=iso=>day(iso).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+const dlab=dv=>`${G[dv.gender]} ${dv.age}`;
+const lname=dv=>dv.league+(dv.group?' · '+dv.group:'');
+
+function load(){
+  fetch('data.json').then(r=>r.json()).then(j=>{D=j;D.divisions.forEach((d,k)=>{d.k=k;DIV[d.id]=d});
+    FCW=D.fcw.map((f,k)=>({k,dv:DIV[f.div],t:DIV[f.div].teams[f.i]}));
+    EVT={};(D.events||[]).forEach(e=>e.teams.forEach(p=>p.keys.forEach(k=>{(EVT[k]=EVT[k]||[]).push({e,p})})));
+    figs();route();}).catch(e=>{$('#app').innerHTML='<p>Could not load data.json.</p>'});
+}
+function figs(){
+  const games=D.divisions.reduce((s,d)=>s+d.total,0),played=D.divisions.reduce((s,d)=>s+d.played,0);
+  const risk=FCW.filter(x=>{const p=x.dv.prorel?.teams?.[x.t.i];return p&&p.relegation>0.2}).length;
+  $('#figs').innerHTML=[[FCW.length,'FC Westlake teams tracked'],[played.toLocaleString(),'results read'],[(games-played).toLocaleString(),'games still to play'],[risk,'teams with a real relegation risk']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+  $('#foot').innerHTML=`Independent and unofficial. Results from league websites through ${fd(D.today)}; built ${esc(D.generated.replace('T',' '))}. Estimates are chances, not guarantees. <a href="#method">How it works</a>`;
+}
+function teamPerspective(m,i){const home=m.h===i;return{home,opp:home?m.a:m.h,gf:home?m.hs:m.as,ga:home?m.as:m.hs,pw:home?m.p[0]:m.p[2],pd:m.p[1],pl:home?m.p[2]:m.p[0]}}
+function nextGame(dv,i){return dv.matches.find(m=>m.hs==null&&m.d>=D.todayD&&(m.h===i||m.a===i))}
+function probBar(w,d,l){return `<div class="prob" title="Win ${pct(w)} · Draw ${pct(d)} · Loss ${pct(l)}"><i class="pw" style="width:${w*100}%"></i><i class="pd" style="width:${d*100}%"></i><i class="pl" style="width:${l*100}%"></i></div>`}
+function prTag(dv,i){const p=dv.prorel?.teams?.[i];if(!p)return '';
+  if(p.relegation!=null&&p.relegation>=0.05)return `<span class="tag red">${pct(p.relegation)} relegation</span>`;
+  if(p.promotion!=null&&p.promotion>=0.05)return `<span class="tag gold">${pct(p.promotion)} promotion</span>`;
+  if(p.relegation!=null)return `<span class="tag green">Safe</span>`;return ''}
+
+/* ---------- views ---------- */
+function home(){
+  const leagues=[...new Set(FCW.map(x=>x.dv.league))];
+  const sel=sessionGet('lg')||'All';
+  const items=FCW.filter(x=>sel==='All'||(sel==='Completed'?x.dv.final:x.dv.league===sel)).sort((a,b)=>a.dv.league.localeCompare(b.dv.league)||a.dv.gender.localeCompare(b.dv.gender)||a.dv.age.localeCompare(b.dv.age));
+  const card=x=>{const {dv,t}=x,ng=nextGame(dv,t.i);let nx=dv.final?'<span class="tag gold">Final · season complete</span>':'<span class="small">No games left</span>';
+    if(ng){const p=teamPerspective(ng,t.i);nx=`<div class="small">Next: ${fd(ng.date)} ${p.home?'vs':'at'} ${esc(dv.teams[p.opp].name)}</div>${probBar(p.pw,p.pd,p.pl)}<div class="small">Win ${pct(p.pw)} · Draw ${pct(p.pd)}</div>`}
+    return `<a class="card" href="#t-${x.k}"><div class="t">${dlab(dv)} · ${esc(dv.league)}</div><div class="s">${esc(t.name)}${dv.group?' · '+esc(dv.group):''}</div>
+    <div class="row"><span class="pos">${t.pos?ordinal(t.pos):'–'}${dv.final?'<span class="small"> final</span>':''}</span><span class="small">${t.w}-${t.d}-${t.l} · ${t.ppg.toFixed(2)} PPG</span>${prTag(dv,t.i)}</div><div style="margin-top:8px">${nx}</div></a>`};
+  $('#app').innerHTML=`<div class="bar" role="group" aria-label="Filter by league">${['All',...leagues,'Completed'].map(l=>`<button class="btn ${l===sel?'on':''}" data-lg="${esc(l)}">${esc(l)}</button>`).join('')}</div>
+  <p class="small">Position is in the published table (ECNL tables are ranked by points per game). Bars show the chance of a win (navy), draw (blue) or loss (gold) in the next game.</p>
+  <div class="grid">${items.map(card).join('')}</div>`;
+  document.querySelectorAll('[data-lg]').forEach(b=>b.onclick=()=>{sessionSet('lg',b.dataset.lg);home()});
+}
+function ordinal(n){const s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])}
+
+function table(dv,hi,opts={}){
+  const ts=dv.teams.filter(t=>t.core!==false&&(!opts.district||t.district===opts.district));
+  const ord=[...ts].sort((a,b)=>a.pos-b.pos);
+  const pr=dv.prorel?.teams||{};
+  return `<div class="scroll"><table><thead><tr><th>#</th><th>Team</th><th class="n">GP</th><th class="n">W-D-L</th><th class="n">GD</th><th class="n">Pts</th><th class="n">PPG</th><th class="n">Rating</th>${dv.prorel?'<th class="n">Down</th><th class="n">Up</th>':''}</tr></thead><tbody>
+  ${ord.map((t,k)=>{const p=pr[t.i]||{};return `<tr class="${t.fcw?'me':''}"><td>${opts.district?k+1:t.pos}</td><td>${t.fcw?`<a href="#t-${fk(dv,t.i)}">${esc(t.name)}</a>`:esc(t.name)}${opts.showDist&&t.district?` <span class="small">${t.district[0]}</span>`:''}</td><td class="n">${t.gp}</td><td class="n">${t.w}-${t.d}-${t.l}</td><td class="n">${t.gd>0?'+':''}${t.gd}</td><td class="n">${t.pts}</td><td class="n">${t.ppg.toFixed(2)}</td><td class="n">${t.rating>0?'+':''}${t.rating.toFixed(2)}</td>${dv.prorel?`<td class="n">${pct(p.relegation)}</td><td class="n">${p.promotion==null?'–':pct(p.promotion)}</td>`:''}</tr>`}).join('')}
+  </tbody></table></div>`;
+}
+const fk=(dv,i)=>{const f=FCW.find(x=>x.dv===dv&&x.t.i===i);return f?f.k:''};
+
+function team(k){
+  const x=FCW[k];if(!x)return home();const {dv,t}=x,i=t.i,pr=dv.prorel?.teams?.[i];
+  const mine=dv.matches.filter(m=>m.h===i||m.a===i);
+  const past=mine.filter(m=>m.hs!=null).reverse(),fut=mine.filter(m=>m.hs==null);
+  const resRow=m=>{const p=teamPerspective(m,i),r=p.gf>p.ga?'W':p.gf===p.ga?'D':'L';return `<tr><td>${fd(m.date)}</td><td>${p.home?'vs':'at'} ${esc(dv.teams[p.opp].name)}</td><td class="n"><span class="tag ${r==='W'?'green':r==='L'?'red':''}">${r} ${p.gf}–${p.ga}</span></td><td class="n small">${pct(p.pw)} win chance before</td></tr>`};
+  const futRow=m=>{const p=teamPerspective(m,i);const late=m.d<D.todayD;return `<tr><td>${fd(m.date)}</td><td>${p.home?'vs':'at'} ${esc(dv.teams[p.opp].name)}${late?' <span class="small">(result not posted)</span>':''}</td><td>${probBar(p.pw,p.pd,p.pl)}</td><td class="n small">W ${pct(p.pw)} · D ${pct(p.pd)} · L ${pct(p.pl)}</td></tr>`};
+  const kg=dv.prorel?.keyGames?.[i]||[];
+  const dist=pr?pr.posDist:t.posDist;const size=dist.length;
+  const cutFrom=pr&&pr.relegation!=null?8:99;
+  $('#app').innerHTML=`<p class="small"><a href="#home">All teams</a> › ${esc(dv.league)}</p>
+  <h1>${dlab(dv)} ${esc(dv.league)}</h1><p class="lede">${esc(t.name)}${dv.group?' · '+esc(dv.group):''}${pr&&pr.district?` · ${pr.district} district`:''} · <a href="${esc(dv.source)}" rel="noopener">league site</a></p>
+  ${dv.final?`<div class="note"><b>Season complete.</b> Final standings as published by the league${dv.unposted?` (${dv.unposted} game${dv.unposted>1?'s':''} with no result posted)`:''}.</div>`:''}
+  <div class="stat"><div><b>${t.pos?ordinal(t.pos):'–'}</b><span>${dv.final?'final place':'of'} ${dv.final?'of ':''}${dv.teams.filter(t=>t.core!==false).length} in the table</span></div>${pr&&pr.district?`<div><b>${ordinal(pr.districtPos)}</b><span>of ${pr.size} in ${pr.district}</span></div>`:''}<div><b>${t.w}-${t.d}-${t.l}</b><span>W-D-L · ${t.gf}–${t.ga} goals</span></div><div><b>${t.ppg.toFixed(2)}</b><span>points per game</span></div><div><b>${t.rating>0?'+':''}${t.rating.toFixed(2)}</b><span>rating · ${ordinal(t.ratingRank)} in division</span></div>${pr&&pr.relegation!=null?`<div><b style="color:var(--bad)">${pct(pr.relegation)}</b><span>chance of relegation</span></div>`:''}${pr&&pr.promotion!=null?`<div><b style="color:var(--gold)">${pct(pr.promotion)}</b><span>chance of promotion</span></div>`:''}</div>
+  ${dv.rules?`<div class="note">${esc(dv.rules)}</div>`:''}
+  ${kg.length?`<section class="sec"><h2>Games that matter most</h2><p class="lede">Remaining games whose result moves this team's ${kg[0].what} chance the most, from 20,000 simulated seasons.</p>${kg.map(g=>keyGame(dv,i,g)).join('')}</section>`:''}
+  ${dv.final?'':`<section class="sec two"><div><h2>Coming up</h2>${fut.length?`<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Opponent</th><th>Chance</th><th class="n">W · D · L</th></tr></thead><tbody>${fut.map(futRow).join('')}</tbody></table></div>`:'<p class="small">No league games left.</p>'}</div>
+  <div><h2>Where they could finish</h2><p class="lede">Chance of each final ${pr&&pr.district?'district ':''}position${cutFrom<99?' (red = relegation places)':''}.</p>
+  <div class="dist">${dist.map((p,j)=>`<i class="${j+1>=cutFrom?'cut':j===0&&pr&&pr.promotion!=null?'top':''}" style="height:${Math.max(2,p/Math.max(...dist)*100)}%" title="${ordinal(j+1)}: ${pct(p)}"></i>`).join('')}</div>
+  <div class="small" style="display:flex;justify-content:space-between"><span>1st</span><span>${ordinal(size)}</span></div>
+  <p class="small">Projected finish: ${t.projPpg.toFixed(2)} PPG.</p></div></section>`}
+  <section class="sec"><h2>${dv.final?'Final table · ':''}${esc(lname(dv))}</h2>${table(dv,i,{showDist:!!pr})}</section>
+  ${evSection(k)}
+  <section class="sec"><h2>League results</h2>${past.length?`<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Opponent</th><th class="n">Result</th><th class="n">Model said</th></tr></thead><tbody>${past.map(resRow).join('')}</tbody></table></div>`:'<p class="small">No results yet.</p>'}</section>`;
+  scrollTo(0,0);
+}
+/* ---------- tournaments & showcases ---------- */
+const KIND={showcase:'Showcase','league-cup':'League cup',tournament:'Tournament'};
+const short=n=>n.replace(/^FC Westlake\s*-?\s*/,'').replace(/\s*\((TXS?)\)/g,'').trim();
+function gameRes(g,team){if(g.hs==null)return null;const home=g.home===team;const gf=home?g.hs:g.as,ga=home?g.as:g.hs;let r=gf>ga?'W':gf<ga?'L':'D',pk='';
+  if(g.pk&&gf===ga){const pf=home?g.pk[0]:g.pk[1],pa=home?g.pk[1]:g.pk[0];pk=` (${pf}–${pa} pens)`}return{home,gf,ga,r,pk,opp:home?g.away:g.home}}
+function gameRow(g,team,today){const x=gameRes(g,team);const opp=g.home===team?g.away:g.home;
+  return `<tr><td>${fd(g.date)}</td><td>${g.home===team?'vs':'at'} ${esc(opp)}${g.round&&!/group/i.test(g.round)&&g.round!=='Bracket'?` <span class="tag">${esc(g.round)}</span>`:''}${g.status==='Forfeit'?' <span class="small">(forfeit)</span>':''}</td><td class="n">${x?`<span class="tag ${x.r==='W'?'green':x.r==='L'?'red':''}">${x.r} ${x.gf}–${x.ga}</span>${x.pk?`<span class="small">${x.pk}</span>`:''}`:`<span class="small">${g.date>=today?'upcoming':'no result posted'}</span>`}</td></tr>`}
+function finTag(f){if(!f)return '';return `<span class="tag ${f==='Champions'?'gold':f==='Finalist'?'green':''}">${esc(f)}</span>`}
+function recStr(p){return `${p.w}-${p.d}-${p.l}`}
+function evSection(k){
+  const list=(EVT[k]||[]).slice().sort((a,b)=>a.e.start.localeCompare(b.e.start));
+  if(!list.length)return `<section class="sec"><h2>Tournaments &amp; showcases</h2><p class="small">No tournament or showcase games found for this team yet.</p></section>`;
+  const tot=list.reduce((s,{p})=>({w:s.w+p.w,d:s.d+p.d,l:s.l+p.l,gf:s.gf+p.gf,ga:s.ga+p.ga}),{w:0,d:0,l:0,gf:0,ga:0});
+  return `<section class="sec"><h2>Tournaments &amp; showcases</h2><p class="lede">${list.length} event${list.length>1?'s':''} · ${tot.w}-${tot.d}-${tot.l} · ${tot.gf}–${tot.ga} goals. Scores come from each event's own results pages. <a href="#events">All club events</a></p>
+  ${list.map(({e,p})=>`<details class="ev"><summary><span><b>${esc(e.name)}</b> <span class="small">${esc(e.dates)} · ${esc(e.place)}</span></span><span class="evr">${finTag(p.finish)} <span class="tag">${KIND[e.kind]}</span> <b>${recStr(p)}</b></span></summary>
+  <div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Opponent</th><th class="n">Result</th></tr></thead><tbody>${e.games.filter(g=>g.home===p.team||g.away===p.team).map(g=>gameRow(g,p.team,D.today)).join('')}</tbody></table></div>
+  <p class="small">Source: <a href="${esc(e.url)}" rel="noopener">${esc(e.source)}</a></p></details>`).join('')}</section>`;
+}
+function events(){
+  const E=D.events||[];const progs=[...new Set(E.flatMap(e=>e.teams.map(p=>p.program)))].sort();
+  const sel=sessionGet('evp')||'All',kind=sessionGet('evk')||'all';
+  const inScope=(e,p)=>(sel==='All'||p.program===sel)&&(kind==='all'||e.kind===kind);
+  const parts=E.flatMap(e=>e.teams.filter(p=>inScope(e,p)).map(p=>({e,p})));
+  const sum=a=>a.reduce((s,{p})=>({w:s.w+p.w,d:s.d+p.d,l:s.l+p.l,gf:s.gf+p.gf,ga:s.ga+p.ga,gp:s.gp+p.gp}),{w:0,d:0,l:0,gf:0,ga:0,gp:0});
+  const T=sum(parts);const evN=new Set(parts.map(x=>x.e.id)).size,teamN=new Set(parts.map(x=>x.p.team)).size;
+  const titles=parts.filter(x=>x.p.finish==='Champions'),finals=parts.filter(x=>x.p.finish==='Finalist');
+  const wp=s=>s.gp?(s.w+0.5*s.d)/s.gp:0;
+  const byProg=progs.map(pr=>{const a=E.flatMap(e=>e.teams.filter(p=>p.program===pr&&(kind==='all'||e.kind===kind)).map(p=>({e,p})));const s=sum(a);return{pr,s,ev:new Set(a.map(x=>x.e.id)).size,tm:new Set(a.map(x=>x.p.team)).size,ti:a.filter(x=>x.p.finish==='Champions').length,fi:a.filter(x=>x.p.finish==='Finalist').length}}).filter(r=>r.s.gp||r.ev);
+  const teamAgg={};parts.forEach(({e,p})=>{const t=teamAgg[p.team]=teamAgg[p.team]||{team:p.team,keys:p.keys,program:p.program,w:0,d:0,l:0,gf:0,ga:0,gp:0,ev:0,ti:0};t.w+=p.w;t.d+=p.d;t.l+=p.l;t.gf+=p.gf;t.ga+=p.ga;t.gp+=p.gp;t.ev++;if(p.finish==='Champions')t.ti++});
+  const best=Object.values(teamAgg).filter(t=>t.gp>=4).sort((a,b)=>(b.w*3+b.d)/b.gp-(a.w*3+a.d)/a.gp||(b.gf-b.ga)-(a.gf-a.ga)).slice(0,10);
+  const up=E.flatMap(e=>e.games.filter(g=>g.hs==null&&g.date>=D.today).flatMap(g=>e.teams.filter(p=>inScope(e,p)&&(g.home===p.team||g.away===p.team)).map(p=>({e,g,p})))).sort((a,b)=>a.g.date.localeCompare(b.g.date));
+  const tlink=t=>t.keys&&t.keys.length?`<a href="#t-${t.keys[t.keys.length-1]}">${esc(short(t.team))}</a>`:esc(short(t.team));
+  const evs=E.filter(e=>e.teams.some(p=>inScope(e,p)));
+  $('#app').innerHTML=`<h1>Tournaments &amp; showcases</h1>
+  <p class="lede">Every tournament, showcase and league cup FC Westlake teams played this season. Events were found on team calendars in PlayMetrics; every game and score here comes from the event's own results pages, never from PlayMetrics.</p>
+  <div class="bar" role="group" aria-label="Program">${['All',...progs].map(l=>`<button class="btn ${l===sel?'on':''}" data-evp="${esc(l)}">${esc(l)}</button>`).join('')}</div>
+  <div class="bar" role="group" aria-label="Event type">${[['all','All events'],['tournament','Tournaments'],['showcase','Showcases'],['league-cup','League cups']].map(([v,l])=>`<button class="btn ${v===kind?'on':''}" data-evk="${v}">${l}</button>`).join('')}</div>
+  <div class="stat"><div><b>${evN}</b><span>events</span></div><div><b>${teamN}</b><span>teams took part</span></div><div><b>${T.gp}</b><span>games played</span></div><div><b>${T.w}-${T.d}-${T.l}</b><span>W-D-L</span></div><div><b>${pct(wp(T))}</b><span>points won (draw = half)</span></div><div><b>${T.gf}–${T.ga}</b><span>goals for–against</span></div><div><b style="color:var(--gold)">${titles.length}</b><span>titles · ${finals.length} runner-up</span></div></div>
+  ${sel==='All'?`<section class="sec"><h2>By program</h2><div class="scroll"><table class="stack"><thead><tr><th>Program</th><th class="n">Teams</th><th class="n">Events</th><th class="n">GP</th><th class="n">W-D-L</th><th class="n">GD</th><th class="n">Points won</th><th class="n">Titles</th><th class="n">Finals lost</th></tr></thead><tbody>${byProg.map(r=>`<tr><td><a href="#events" data-evp2="${esc(r.pr)}">${esc(r.pr)}</a></td><td class="n">${r.tm}</td><td class="n">${r.ev}</td><td class="n">${r.s.gp}</td><td class="n">${r.s.w}-${r.s.d}-${r.s.l}</td><td class="n">${r.s.gf-r.s.ga>0?'+':''}${r.s.gf-r.s.ga}</td><td class="n"><b>${pct(wp(r.s))}</b></td><td class="n">${r.ti||''}</td><td class="n">${r.fi||''}</td></tr>`).join('')}</tbody></table></div></section>`:''}
+  <section class="sec two"><div><h2>Titles &amp; finals</h2>${titles.length+finals.length?`<div class="scroll"><table class="stack"><thead><tr><th>Team</th><th>Event</th><th>Finish</th></tr></thead><tbody>${[...titles,...finals].map(({e,p})=>`<tr><td>${tlink(p)}</td><td>${esc(e.name)}<div class="small">${esc(e.dates)}</div></td><td>${finTag(p.finish)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="small">None in this selection.</p>'}</div>
+  <div><h2>Best event records</h2><p class="lede">Teams with at least 4 event games, by points per game.</p><div class="scroll"><table class="stack"><thead><tr><th>Team</th><th class="n">Events</th><th class="n">W-D-L</th><th class="n">GD</th><th class="n">PPG</th></tr></thead><tbody>${best.map(t=>`<tr><td>${tlink(t)}<div class="small">${esc(t.program)}</div></td><td class="n">${t.ev}</td><td class="n">${t.w}-${t.d}-${t.l}</td><td class="n">${t.gf-t.ga>0?'+':''}${t.gf-t.ga}</td><td class="n"><b>${((t.w*3+t.d)/t.gp).toFixed(2)}</b></td></tr>`).join('')}</tbody></table></div></div></section>
+  ${up.length?`<section class="sec"><h2>Coming up</h2><div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Team</th><th>Event</th><th>Opponent</th></tr></thead><tbody>${up.map(({e,g,p})=>`<tr><td>${fd(g.date)}</td><td>${tlink(p)}</td><td>${esc(e.name)}</td><td>${esc(g.home===p.team?g.away:g.home)}</td></tr>`).join('')}</tbody></table></div></section>`:''}
+  <section class="sec"><h2>Event by event</h2><p class="lede">Newest first. Open an event to see each team's games.</p>
+  ${evs.slice().reverse().map(e=>{const ps=e.teams.filter(p=>inScope(e,p));const s=sum(ps.map(p=>({p})));const tt=ps.filter(p=>p.finish==='Champions').length;
+    return `<details class="ev"><summary><span><b>${esc(e.name)}</b> <span class="small">${esc(e.dates)} · ${esc(e.place)}</span></span><span class="evr"><span class="tag">${KIND[e.kind]}</span>${tt?` <span class="tag gold">${tt} title${tt>1?'s':''}</span>`:''} <span class="small">${ps.length} team${ps.length>1?'s':''}</span> <b>${s.w}-${s.d}-${s.l}</b></span></summary>
+    <div class="scroll"><table class="stack"><thead><tr><th>Team</th><th>Division</th><th class="n">W-D-L</th><th class="n">Goals</th><th>Finish</th></tr></thead><tbody>${ps.map(p=>{const gs=e.games.filter(g=>g.home===p.team||g.away===p.team);return `<tr><td>${tlink(p)}<div class="small">${esc(p.program)}</div></td><td class="small">${esc([...new Set(gs.map(g=>g.div+(g.flight&&g.flight!==g.div?' '+g.flight:'')))].join(', '))}</td><td class="n">${recStr(p)}${p.upcoming?` <span class="small">+${p.upcoming} to play</span>`:''}</td><td class="n">${p.gf}–${p.ga}</td><td>${finTag(p.finish)}</td></tr>`}).join('')}</tbody></table></div>
+    <details class="sub"><summary class="small">All ${e.games.length} games</summary><div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Home</th><th class="n">Score</th><th>Away</th></tr></thead><tbody>${e.games.filter(g=>ps.some(p=>p.team===g.home||p.team===g.away)).map(g=>`<tr><td>${fd(g.date)}</td><td>${esc(short(g.home))}</td><td class="n">${g.hs==null?'–':`${g.hs}–${g.as}${g.pk?` <span class="small">(${g.pk[0]}–${g.pk[1]} p)</span>`:''}`}</td><td>${esc(short(g.away))}</td></tr>`).join('')}</tbody></table></div></details>
+    <p class="small">Source: <a href="${esc(e.url)}" rel="noopener">${esc(e.source)}</a></p></details>`}).join('')}</section>
+  ${(D.unverified||[]).length?`<section class="sec"><h2>Still to verify</h2><p class="lede">These events appear on team calendars, but their own results pages haven't been found yet, so no scores are shown.</p>${D.unverified.map(u=>`<div class="kg"><b>${esc(u.name)}</b> · ${esc(u.dates)} · ${esc(u.place)}<div class="small">${esc(u.note)}</div></div>`).join('')}</section>`:''}`;
+  document.querySelectorAll('[data-evp]').forEach(b=>b.onclick=()=>{sessionSet('evp',b.dataset.evp);events()});
+  document.querySelectorAll('[data-evp2]').forEach(b=>b.onclick=ev=>{ev.preventDefault();sessionSet('evp',b.dataset.evp2);events()});
+  document.querySelectorAll('[data-evk]').forEach(b=>b.onclick=()=>{sessionSet('evk',b.dataset.evk);events()});
+  scrollTo(0,0);
+}
+
+function keyGame(dv,i,g){
+  const H=dv.teams[g.h].name,A=dv.teams[g.a].name,w=g.what;
+  let o;
+  if(g.own){const home=g.h===i;const win=home?g.ifHome:g.ifAway,loss=home?g.ifAway:g.ifHome;
+    o=[[`Win`,win],[`Draw`,g.ifDraw],[`Loss`,loss]];}
+  else o=[[`${H} win`,g.ifHome],['Draw',g.ifDraw],[`${A} win`,g.ifAway]];
+  return `<div class="kg"><b>${fd(dateOf(g.d))}</b> · ${esc(H)} vs ${esc(A)} ${g.own?'':'<span class="small">(rival game)</span>'}
+  <div class="o">${o.map(([l,p])=>`<span class="tag ${w==='relegation'?(p>0.5?'red':''):(p>0.5?'gold':'')}">${esc(l)} → ${pct(p)} ${w}</span>`).join('')}</div></div>`;
+}
+function dateOf(d){const b=new Date(2026,7,1);b.setDate(b.getDate()+d);return `${b.getFullYear()}-${String(b.getMonth()+1).padStart(2,'0')}-${String(b.getDate()).padStart(2,'0')}`}
+
+function watch(){
+  const rows=FCW.filter(x=>x.dv.prorel&&x.dv.prorel.teams[x.t.i]).map(x=>({...x,p:x.dv.prorel.teams[x.t.i]}));
+  const risk=rows.filter(r=>r.p.relegation!=null).sort((a,b)=>b.p.relegation-a.p.relegation);
+  const up=rows.filter(r=>r.p.promotion!=null&&r.p.promotion>0.001).sort((a,b)=>b.p.promotion-a.p.promotion);
+  const row=r=>{const kg=(r.dv.prorel.keyGames[r.t.i]||[]).find(g=>g.what==='relegation'&&g.own);
+    return `<tr><td><a href="#t-${r.k}">${esc(r.t.name)}</a><div class="small">${dlab(r.dv)} · ${esc(r.dv.league)}</div></td><td>${r.p.district||'–'}</td><td class="n">${ordinal(r.p.districtPos)} of ${r.p.size}</td><td class="n">${r.t.ppg.toFixed(2)}</td><td><div class="meter"><i style="width:${r.p.relegation*100}%;background:var(--bad)"></i></div></td><td class="n"><b>${pct(r.p.relegation)}</b></td><td class="small">${kg?`${fd(dateOf(kg.d))} vs ${esc(r.dv.teams[kg.h===r.t.i?kg.a:kg.h].name)}`:''}</td></tr>`};
+  $('#app').innerHTML=`<h1>Promotion &amp; relegation</h1>
+  <p class="lede">ECNL RL STXCL and N1 are split into East and West districts. The 8th-placed team in each district goes down at season end: STXCL to N1, N1 to the STXCL Western Conference. District winners in N1 go up to STXCL, and the STXCL WC Bracket A winner goes up to N1. U13 is decided on fall results only; U14 and up on fall and spring. Chances come from simulating every remaining game 20,000 times.</p>
+  <div class="note">Rules confirmed by FC Westlake: the East/West split for STXCL U14–U17; in a district of more than 8, everyone 8th or lower goes down; N1 district winners and STXCL WC Bracket A winners go up.</div>
+  <section class="sec"><h2>Relegation watch</h2><div class="scroll"><table class="stack"><thead><tr><th>Team</th><th>District</th><th class="n">Place</th><th class="n">PPG</th><th>Risk</th><th class="n">Chance</th><th>Biggest game left</th></tr></thead><tbody>${risk.map(row).join('')}</tbody></table></div></section>
+  ${up.length?`<section class="sec"><h2>Promotion chances</h2><div class="scroll"><table class="stack"><thead><tr><th>Team</th><th>District</th><th class="n">Place</th><th class="n">Chance</th></tr></thead><tbody>${up.map(r=>`<tr><td><a href="#t-${r.k}">${esc(r.t.name)}</a><div class="small">${dlab(r.dv)} · ${esc(r.dv.league)}</div></td><td>${r.p.district||esc(r.dv.group||'')}</td><td class="n">${ordinal(r.p.districtPos)} of ${r.p.size}</td><td class="n"><b>${pct(r.p.promotion)}</b></td></tr>`).join('')}</tbody></table></div></section>`:''}`;
+  scrollTo(0,0);
+}
+
+function clubs(code){
+  const P=D.programs;const cur=P.find(p=>p.code===code)||P[0];
+  const sort=sessionGet('csort')||'now';
+  const rows=[...cur.rows].sort(sort==='proj'?(a,b)=>a.projPos-b.projPos:(a,b)=>a.pos-b.pos);
+  $('#app').innerHTML=`<h1>Club tables</h1><p class="lede">Every age group added together, one row per program. Clubs with more than one program (FC Westlake White and Blue, Solar SC and Solar SC Academy) are kept apart. Ranked by points per game, because programs have played different numbers of games.</p>
+  <div class="bar">${P.map(p=>`<a class="btn ${p===cur?'on':''}" href="#clubs-${p.code.replaceAll('_','-').toLowerCase()}">${esc(p.title)}</a>`).join('')}</div>
+  ${cur.swapped?`<div class="note"><b>What-if table.</b> ${Object.entries(cur.swapped).map(([a,n])=>`${a}: ${n.map(esc).join(' and ')} swapped`).join('; ')}, so the White U13 results count toward Blue and the Blue U13 results toward White. Every other age group is unchanged.</div>`:''}
+  <div class="bar"><button class="btn ${sort==='now'?'on':''}" data-s="now">Table now</button><button class="btn ${sort==='proj'?'on':''}" data-s="proj">Projected at season end</button></div>
+  <div class="scroll"><table><thead><tr><th>#</th><th>Program</th><th class="n">Ages</th><th class="n">GP</th><th class="n">W-D-L</th><th class="n">GD</th><th class="n">Pts</th><th class="n">PPG</th><th class="n">Proj. PPG</th>${cur.ages.map(a=>`<th class="n">${a}</th>`).join('')}</tr></thead><tbody>
+  ${rows.map(p=>`<tr class="${p.fcw?'me':''}"><td>${sort==='proj'?p.projPos:p.pos}</td><td>${esc(p.name)}</td><td class="n">${p.nAges}</td><td class="n">${p.gp}</td><td class="n">${p.w}-${p.d}-${p.l}</td><td class="n">${p.gd>0?'+':''}${p.gd}</td><td class="n">${p.pts}</td><td class="n"><b>${p.ppg.toFixed(2)}</b></td><td class="n">${p.projPpg.toFixed(2)}</td>${cur.ages.map(a=>{const x=p.ages[a];return `<td class="n">${x?`<span class="chip" title="${x.ppg.toFixed(2)} PPG">${x.pos}</span>`:'<span class="small">–</span>'}</td>`}).join('')}</tr>`).join('')}
+  </tbody></table></div><p class="small">Age columns show the program's place in that age group's table. Projected PPG adds the expected points from every remaining game.</p>`;
+  document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{sessionSet('csort',b.dataset.s);clubs(cur.code)});
+  scrollTo(0,0);
+}
+
+function method(){
+  const b=D.backtest;
+  $('#app').innerHTML=`<h1>How it works</h1>
+  <section class="sec two"><div><h2>Where the numbers come from</h2><p>Results and standings are read only from each league's own website. Scores that clubs enter in PlayMetrics are never used; the CTX Premier League publishes its official standings on PlayMetrics league pages, and those are used. CTX tables rank by points, like the league; the others rank by points per game.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>League</th><th>Status</th><th>Source</th></tr></thead><tbody>${D.coverage.map(c=>`<tr><td>${esc(c.league)}</td><td><span class="tag ${c.status==='live'||c.status==='final'?'green':c.status==='pending'?'gold':c.status==='missing'?'red':''}">${esc(c.status)}</span></td><td class="small">${esc(c.source)}</td></tr>`).join('')}</tbody></table></div></div>
+  <div><h2>Ratings and chances</h2><p>Each division gets a goals model: every team has an attack and a defence strength, fitted to its results with recent games counting more, scores capped at 6 so blowouts don't dominate, and a small home-field edge for league games. The rating is the goal difference per game the team would expect against an average team in its own division.</p>
+  <p>Win, draw and loss chances come from those strengths. Season outcomes come from playing out every remaining game 20,000 times and counting how often each finish happens.</p>
+  <p class="small">Ratings compare teams inside one division only. ECNL, ECNL RL, STXCL and N1 teams rarely play each other, so a cross-league ranking isn't possible yet. Tournament results add a few of those links, but not yet enough for a single ranking.</p></div></section>
+  ${b?`<section class="sec"><h2>Tested against what happened</h2><p class="lede">Every week since ${fd(b.from)}, the model was fitted on earlier results only and asked about that week's games.</p>
+  <div class="stat"><div><b>${pct(b.accuracy)}</b><span>of ${b.decided.toLocaleString()} decided games called right</span></div><div><b>${b.n.toLocaleString()}</b><span>games tested</span></div><div><b>${pct(b.drawShare)}</b><span>ended in a draw</span></div></div>
+  <div class="scroll"><table><thead><tr><th>We gave the favourite</th><th>They actually won</th><th>Games</th><th style="width:40%"></th></tr></thead><tbody>${b.calibration.map(c=>`<tr><td>${pct(c.said)}</td><td>${pct(c.happened)}</td><td>${c.n}</td><td><div class="meter"><i style="width:${c.happened*100}%;background:var(--navy)"></i></div></td></tr>`).join('')}</tbody></table></div></section>`:''}`;
+  scrollTo(0,0);
+}
+
+/* ---------- routing ---------- */
+const store={};function sessionGet(k){try{return sessionStorage.getItem('fcw-'+k)}catch(e){return store[k]}}function sessionSet(k,v){try{sessionStorage.setItem('fcw-'+k,v)}catch(e){store[k]=v}}
+function route(){
+  const h=location.hash.slice(1)||'home';
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',h.startsWith(a.getAttribute('href').slice(1))));
+  $('#hero').style.display=h==='home'?'':'none';
+  if(h.startsWith('t-'))team(+h.slice(2));
+  else if(h==='watch')watch();
+  else if(h.startsWith('clubs'))clubs((h.split('-').slice(1).join('_')||'').toUpperCase());
+  else if(h==='method')method();
+  else if(h==='events')events();
+  else home();
+}
+addEventListener('hashchange',route);
+addEventListener('claude:export',e=>{if(!D)return;e.detail.setRows('#app',FCW.map(x=>({Team:x.t.name,Age:dlab(x.dv),League:lname(x.dv),Position:x.t.pos||'',Record:`${x.t.w}-${x.t.d}-${x.t.l}`,PPG:x.t.ppg,Relegation:pct(x.dv.prorel?.teams?.[x.t.i]?.relegation)})))});
+load();
+}
+</script>
+</body>
+</html>

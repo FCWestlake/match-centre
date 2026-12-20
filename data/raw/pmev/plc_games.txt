@@ -1,0 +1,72 @@
+U17/U18 11v11 Boys|2026-08-29|9:30 AM|211032|Group Play|CE Starcrest Soccer Complex Field #2|FC Westlake Central ECNL RL STXCL B2009/10|Boerne SC N1 B2009/10 Red TX|4 - 0||
+U17/U18 11v11 Boys|2026-08-29|10:45 AM|211034|Group Play|CE Starcrest Soccer Complex Field #5|FC Westlake N1 B2009/10 (TX)|RED NTH STXCL-WL BU17|5 - 0||
+U17/U18 11v11 Boys|2026-08-29|2:30 PM|211033|Group Play|CE Starcrest Soccer Complex Field #2|FC Westlake ECNL RL STXCL B2008/09|Lonestar STH ECNL RL STXCL B09/10|0 - 1||
+U17/U18 11v11 Boys|2026-08-29|7:30 PM|211036|Group Play|CE Starcrest Soccer Complex Field #2|Lonestar STH ECNL RL STXCL B09/10|FC Westlake N1 B2009/10 (TX)|2 - 0||
+U17/U18 11v11 Boys|2026-08-30|8:30 AM|211035|Group Play|CE Starcrest Soccer Complex Field #2|Boerne SC N1 B2009/10 Red TX|FC Westlake ECNL RL STXCL B2008/09|1 - 1||
+U17/U18 11v11 Boys|2026-08-30|8:30 AM|211037|Group Play|CE Starcrest Soccer Complex Field #3|RED NTH STXCL-WL BU17|FC Westlake Central ECNL RL STXCL B2009/10|1 - 2||
+U17/U18 11v11 Boys|2026-08-30|12:15 PM|211038|Group Play|CE Starcrest Soccer Complex Field #4|FC Westlake N1 B2009/10 (TX)|Boerne SC N1 B2009/10 Red TX|0 - 2||
+U17/U18 11v11 Boys|2026-08-30|12:15 PM|211039|Group Play|CE Starcrest Soccer Complex Field #5|FC Westlake Central ECNL RL STXCL B2009/10|Lonestar STH ECNL RL STXCL B09/10|0 - 1||
+U17/U18 11v11 Boys|2026-08-30|12:15 PM|211040|Group Play|STAR Soccer Complex Field #10|FC Westlake ECNL RL STXCL B2008/09|RED NTH STXCL-WL BU17|4 - 2||
+U17/U18 11v11 Boys|2026-08-30|4:00 PM|213263|Round 1|STAR Soccer Complex Field #12|Lonestar STH ECNL RL STXCL B09/10|FC Westlake Central ECNL RL STXCL B2009/10|1 - 0||
+U15 11v11 Boys - Silver|2026-08-29|12:00 PM|210997|Group Play|CE Starcrest Soccer Complex Field #3|FC Westlake ECNL RL STXCL B2011/12|Lonestar ATX N1 B2011/12 Red NTH A (TX)|3 - 1||
+U15 11v11 Boys - Silver|2026-08-29|5:15 PM|210990|Group Play|STAR Soccer Complex Field #6|FC Westlake ECNL RL STXCL B2011/12|Boerne SC N1 B2011/12 Red TX|1 - 4||
+U15 11v11 Boys - Silver|2026-08-30|11:00 AM|210992|Group Play|STAR Soccer Complex Field #2|AHFC U15B Premier 1 C|FC Westlake ECNL RL STXCL B2011/12|0 - 3||
+U16 11v11 Boys - Gold/Silver|2026-08-29|10:45 AM|212971|Group Play|CE Starcrest Soccer Complex Field #3|FC Westlake ECNL RL STXCL B2010/11|AHFC U16B Premier RL C|0 - 3||
+U16 11v11 Boys - Gold/Silver|2026-08-30|8:30 AM|212975|Group Play|CE Starcrest Soccer Complex Field #6|FC Westlake ECNL RL STXCL B2010/11|Lonestar ATX N1 B2010/11 Red NTH (TX)|2 - 0||
+U16 11v11 Boys - Gold/Silver|2026-08-30|11:00 AM|212980|Quarterfinal|CE Starcrest Soccer Complex Field #4|AHFC U16B Premier RL C|FC Westlake ECNL RL STXCL B2010/11|2 - 0||
+U15/U16 11v11 Boys - Bronze|2026-08-29|12:00 PM|211020|Group Play|CE Starcrest Soccer Complex Field #5|Lonestar SAT Red STXCL WC BU15|FC Westlake N1 B2011/12 (TX)|0 - 2||
+U15/U16 11v11 Boys - Bronze|2026-08-29|1:43 PM|211017|Group Play|STAR Soccer Complex Field #4|Lion Kings FC 2011/2012|FC Westlake N1 B2010/11 Central (TX)|1 - 5||
+U15/U16 11v11 Boys - Bronze|2026-08-29|5:15 PM|211015|Group Play|CE Starcrest Soccer Complex Field #6|FC Westlake N1 B2011/12 (TX)|10/11B Black|1 - 1||
+U15/U16 11v11 Boys - Bronze|2026-08-29|7:45 PM|211013|Group Play|CE Starcrest Soccer Complex Field #3|Lonestar ATX BU15 Gray NTH|FC Westlake N1 B2010/11 Central (TX)|0 - 2||
+U15/U16 11v11 Boys - Bronze|2026-08-30|11:00 AM|211012|Group Play|STAR Soccer Complex Field #8|FC Westlake N1 B2011/12 (TX)|Boerne Soccer Club 2011/12B Navy|6 - 1||
+U15/U16 11v11 Boys - Bronze|2026-08-30|1:30 PM|211009|Group Play|CE Starcrest Soccer Complex Field #3|FC Westlake N1 B2010/11 Central (TX)|Royal STH STXCL-WC BU15|3 - 1||
+U15/U16 11v11 Boys - Bronze|2026-08-30|5:15 PM|211021|Final|STAR Soccer Complex Field #4|FC Westlake N1 B2010/11 Central (TX)|10/11B Black|1 - 1|4 - 5|
+U14 11v11 Boys - Gold|2026-08-29|1:43 PM|210980|Group Play|STAR Soccer Complex Field #8|Lonestar ATX N1 B2012/13 Red NTH (TX)|FC Westlake ECNL RL STXCL B2012/13|1 - 4||
+U14 11v11 Boys - Gold|2026-08-29|3:45 PM|210983|Group Play|CE Starcrest Soccer Complex Field #2|FC Westlake ECNL RL STXCL B2012/13|U14B N1 Mint|1 - 1||
+U14 11v11 Boys - Gold|2026-08-30|1:30 PM|210986|Group Play|CE Starcrest Soccer Complex Field #5|Lonestar ATX Bronze Nth STXCL-WC BU14|FC Westlake ECNL RL STXCL B2012/13|0 - 4||
+U14/U15 11v11 Girls - Bronze|2026-08-29|3:30 PM|213106|Group Play|STAR Soccer Complex Field #2|12/13G Black|FC Westlake STXCL WC GU14 Blue|0 - 0||
+U14/U15 11v11 Girls - Bronze|2026-08-29|4:58 PM|213105|Group Play|STAR Soccer Complex Field #10|FC Westlake STXCL WC GU14 Blue|AHFC U14G Premier 1 C|2 - 1||
+U14/U15 11v11 Girls - Bronze|2026-08-30|9:45 AM|213108|Quarterfinal|CE Starcrest Soccer Complex Field #6|FC Westlake STXCL WC GU14 Blue|12/13G Black|3 - 0||
+U14/U15 11v11 Girls - Bronze|2026-08-30|2:45 PM|213110|Semi-Final|STAR Soccer Complex Field #10|FC Westlake STXCL WC GU14 Blue|Lonestar ATX White NTH STXCL-WC GU15|2 - 0||
+U14/U15 11v11 Girls - Bronze|2026-08-30|5:15 PM|213112|Final|STAR Soccer Complex Field #2|AHFC U14G Premier 1 C|FC Westlake STXCL WC GU14 Blue|0 - 3||
+U13 11v11 Boys - Gold|2026-08-29|10:45 AM|212956|Group Play|CE Starcrest Soccer Complex Field #2|FC Westlake Central ECNL RL STXCL B2013/14|Lonestar ATX N1 B2013/14 Red STH (TX)|0 - 0||
+U13 11v11 Boys - Gold|2026-08-30|8:30 AM|212949|Group Play|STAR Soccer Complex Field #6|FC Westlake Central ECNL RL STXCL B2013/14|Lonestar ATX N1 B2013/14 Royal NTH (TX)|3 - 1||
+U13 11v11 Boys - Gold|2026-08-30|11:00 AM|212951|Group Play|CE Starcrest Soccer Complex Field #6|ATX N1 B2013/14 Red NTH (TX)|FC Westlake Central ECNL RL STXCL B2013/14|1 - 1||
+U13 11v11 Boys - Gold|2026-08-30|4:00 PM|213270|Round 1|STAR Soccer Complex Field #8|AHFC U13B Premier RL C|FC Westlake Central ECNL RL STXCL B2013/14|1 - 1|0 - 1|
+U13 11v11 Girls - Silver|2026-08-29|1:30 PM|212958|Group Play|STAR Soccer Complex Field #6|Lonestar ATX ECNL RL STXCL G2013/14 Red (Pre-ECNL)|FC Westlake N1 G2013/14 Central (TX)|2 - 0||
+U13 11v11 Girls - Silver|2026-08-29|2:45 PM|212960|Group Play|STAR Soccer Complex Field #6|Lonestar ATX Red NTH STXCL-WC GU13|FC Westlake Central Pre-ECNL G2014/15 Blue|0 - 2||
+U13 11v11 Girls - Silver|2026-08-29|4:13 PM|212962|Group Play|STAR Soccer Complex Field #4|Lightning|FC Westlake N1 G2013/14 Central (TX)|2 - 2||
+U13 11v11 Girls - Silver|2026-08-29|5:28 PM|212964|Group Play|STAR Soccer Complex Field #4|Lonestar ATX Royal NTH STXCL-WC GU13|FC Westlake Central Pre-ECNL G2014/15 Blue|0 - 2||
+U13 11v11 Girls - Silver|2026-08-30|12:15 PM|212965|Group Play|STAR Soccer Complex Field #12|FC Westlake N1 G2013/14 Central (TX)|AHFC U13G Premier W|0 - 0||
+U13 11v11 Girls - Silver|2026-08-30|2:45 PM|212967|Group Play|STAR Soccer Complex Field #6|FC Westlake Central Pre-ECNL G2014/15 Blue|AHFC Pre ECNL U12G White|2 - 0||
+U13 11v11 Girls - Silver|2026-08-30|5:15 PM|212970|Final|STAR Soccer Complex Field #12|Lonestar ATX ECNL RL STXCL G2013/14 Red (Pre-ECNL)|FC Westlake Central Pre-ECNL G2014/15 Blue|1 - 0||
+U12 9v9 Girls - Gold|2026-08-29|9:30 AM|210887|Group Play|STAR Soccer Complex Field #4 Field #4B|Lion Kings FC 2014/2015 Girls|FC Westlake Central Pre-ECNL GU12 White|5 - 3||
+U12 9v9 Girls - Gold|2026-08-30|8:30 AM|210890|Group Play|STAR Soccer Complex Field #9 Field #9B|FC Westlake Central Pre-ECNL GU12 White|Lonestar ATX Red Sth STXCL-WC GU12 (Pre-ECNL)|0 - 3||
+U12 9v9 Girls - Gold|2026-08-30|11:00 AM|210895|Quarterfinal|STAR Soccer Complex Field #5 Field #5B|Lonestar ATX Red Sth STXCL-WC GU12 (Pre-ECNL)|FC Westlake Central Pre-ECNL GU12 White|2 - 0||
+U12 9v9 Girls - Bronze|2026-08-29|10:45 AM|210901|Group Play|STAR Soccer Complex Field #4 Field #4B|Lonestar ATX Silver NTH STXCL-WC GU12|FC Westlake STXCL WC GU12 Central Blue|0 - 4||
+U12 9v9 Girls - Bronze|2026-08-29|2:30 PM|210904|Group Play|STAR Soccer Complex Field #5 Field #5B|FC Westlake STXCL WC GU12 Central Blue|LoneStar ATX White NTH STXCL-WC GU12|4 - 1||
+U12 9v9 Girls - Bronze|2026-08-30|2:45 PM|210907|Group Play|STAR Soccer Complex Field #9 Field #9A|Lonestar ATX Royal STH STXCL-WC GU12|FC Westlake STXCL WC GU12 Central Blue|1 - 0||
+U11 9v9 Girls - Gold|2026-08-29|9:30 AM|210828|Group Play|STAR Soccer Complex Field #9 Field #9A|Lonestar ATX Red NW A STXCL-WC GU11 (Pre-ECNL)|FC Westlake Pre-ECNL GU11 Blue|0 - 6||
+U11 9v9 Girls - Gold|2026-08-29|1:15 PM|210830|Group Play|STAR Soccer Complex Field #7 Field #7B|Lonestar SAT G15/16 Pre-ECNL Royal|FC Westlake Pre-ECNL GU11 Blue|2 - 2||
+U11 9v9 Girls - Gold|2026-08-30|12:15 PM|210831|Group Play|STAR Soccer Complex Field #7 Field #7A|FC Westlake Pre-ECNL GU11 Blue|AHFC CENTRAL PREMIER I STXCL EC GU11|5 - 0||
+U11 9v9 Girls - Gold|2026-08-30|5:15 PM|210833|Final|STAR Soccer Complex Field #9 Field #9A|FC Westlake Pre-ECNL GU11 Blue|Lonestar SAT G15/16 Pre-ECNL Royal|2 - 0||
+U11 9v9 Girls - Bronze|2026-08-29|12:00 PM|210842|Group Play|STAR Soccer Complex Field #9 Field #9B|FC Westlake Pre-ECNL GU10 Blue|AHFC U11G Premier 3 C|0 - 1||
+U11 9v9 Girls - Bronze|2026-08-29|1:15 PM|210844|Group Play|STAR Soccer Complex Field #9 Field #9B|FC Westlake Pre-ECNL GU11 Gold|Boerne Soccer Club 2015/16G Navy|5 - 0||
+U11 9v9 Girls - Bronze|2026-08-29|5:00 PM|210845|Group Play|STAR Soccer Complex Field #9 Field #9A|FC Westlake Pre-ECNL GU10 Blue|AHFC PRE ECNL U10G WHITE|4 - 0||
+U11 9v9 Girls - Bronze|2026-08-30|8:30 AM|210847|Group Play|STAR Soccer Complex Field #9 Field #9A|FC Westlake Pre-ECNL GU11 Gold|AHFC U11G Blue C|5 - 0||
+U11 9v9 Girls - Bronze|2026-08-30|1:30 PM|210850|Group Play|STAR Soccer Complex Field #7 Field #7B|Lonestar ATX White NTH STXCL-WC GU11|FC Westlake Pre-ECNL GU10 Blue|0 - 8||
+U11 9v9 Girls - Bronze|2026-08-30|1:30 PM|210852|Group Play|STAR Soccer Complex Field #5 Field #5B|Lonestar SAT G15/16 White|FC Westlake Pre-ECNL GU11 Gold|0 - 5||
+U11 9v9 Girls - Bronze|2026-08-30|5:15 PM|210853|Final|STAR Soccer Complex Field #5 Field #5A|FC Westlake Pre-ECNL GU10 Blue|FC Westlake Pre-ECNL GU11 Gold|1 - 1|4 - 3|
+U10 7v7 Boys - Silver|2026-08-29|9:30 AM|210784|Group Play|STAR Soccer Complex Field #13|Premier Futbol Academy - Mint|FC Westlake BU9 Elite White|2 - 6||
+U10 7v7 Boys - Silver|2026-08-29|12:00 PM|210783|Group Play|STAR Soccer Complex Field #11 7v7|Lion Kings FC 2017/2018|FC Westlake BU9 Elite Blue|0 - 5||
+U10 7v7 Boys - Silver|2026-08-29|2:30 PM|210787|Group Play|STAR Soccer Complex Field #11 7v7|FC Westlake BU9 Elite White|U9 Boys Mint|3 - 1||
+U10 7v7 Boys - Silver|2026-08-29|5:00 PM|210785|Group Play|STAR Soccer Complex Field #11 7v7|U9 Boys Mint|FC Westlake Pre-ECNL STXCL B2016/17 Gold|1 - 6||
+U10 7v7 Boys - Silver|2026-08-29|6:15 PM|210786|Group Play|STAR Soccer Complex Field #11 7v7|FC Westlake BU9 Elite Blue|Premier Futbol Academy - Mint|8 - 0||
+U10 7v7 Boys - Silver|2026-08-29|7:30 PM|210788|Group Play|STAR Soccer Complex Field #11 7v7|FC Westlake Pre-ECNL STXCL B2016/17 Gold|Lion Kings FC 2017/2018|7 - 0||
+U10 7v7 Boys - Silver|2026-08-30|11:00 AM|210790|Group Play|STAR Soccer Complex Field #11 7v7|Lion Kings FC 2017/2018|FC Westlake BU9 Elite White|0 - 3||
+U10 7v7 Boys - Silver|2026-08-30|11:00 AM|210791|Group Play|STAR Soccer Complex Field #13|Premier Futbol Academy - Mint|FC Westlake Pre-ECNL STXCL B2016/17 Gold|0 - 9||
+U10 7v7 Boys - Silver|2026-08-30|12:15 PM|210789|Group Play|STAR Soccer Complex Field #11 7v7|U9 Boys Mint|FC Westlake BU9 Elite Blue|0 - 11||
+U10 7v7 Boys - Silver|2026-08-30|2:45 PM|213264|Round 1|STAR Soccer Complex Field #13|FC Westlake BU9 Elite Blue|FC Westlake Pre-ECNL STXCL B2016/17 Gold|2 - 6||
+U9/U10 7v7 Girls|2026-08-29|12:00 PM|212900|Group Play|STAR Soccer Complex Field #13|Premier U10G Mint|FC Westlake Pre-ECNL GU10 White|1 - 2||
+U9/U10 7v7 Girls|2026-08-29|7:30 PM|212904|Group Play|STAR Soccer Complex Field #13|Lonestar SAT G16/17 Royal|FC Westlake Pre-ECNL GU10 White|1 - 0||
+U9/U10 7v7 Girls|2026-08-30|8:30 AM|212907|Group Play|STAR Soccer Complex Field #13|FC Westlake Pre-ECNL GU10 White|Lion Kings FC 2016/2017 Girls|1 - 6||

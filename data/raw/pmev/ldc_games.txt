@@ -1,0 +1,139 @@
+U18/U19B Gold|2026-09-05|11:00 AM|218691|Group Play|NEMP 4|FC Westlake ECNL RL B2008/09|Lonestar ATX NTH ECNL RL STXCL B2008/09 Gold A|5 - 0||
+U18/U19B Gold|2026-09-05|3:30 PM|218751|Group Play|NEMP 7|Lonestar ATX NTH ECNL RL STXCL B2008/09 Gold B|FC Westlake ECNL RL B2008/09|0 - 6||
+U18/U19B Gold|2026-09-06|9:30 AM|218814|Group Play|RRMC, TIY Products 3|Dynamos ECNL RL STXCL B2008/09|FC Westlake ECNL RL B2008/09|0 - 2||
+U18/U19B Gold|2026-09-07|10:00 AM|218677|Final|NEMP 8|Atlético Dallas Youth TX-C B 2008/2009|FC Westlake ECNL RL B2008/09|0 - 0|4 - 5|
+U17B Premier|2026-09-05|12:30 PM|218633|Group Play|NEMP 13|FC Westlake ECNL RL B2009/10|09/10B MLS Next|1 - 1||
+U17B Premier|2026-09-05|6:30 PM|218672|Group Play|NEMP 5|Lonestar ATX White ECNL RL B2009/10|FC Westlake ECNL RL B2009/10|2 - 1||
+U17B Premier|2026-09-06|3:30 PM|218704|Group Play|NEMP 11|Lonestar ATX NTH ECNL RL STXCL B2009/10|FC Westlake ECNL RL B2009/10|0 - 2||
+U17B Gold|2026-09-05|11:00 AM|218644|Group Play|NEMP 1|FC Westlake Central ECNL RL STXCL B2009/10|[ HOLD - TBD ]|1 - 0||Forfeit
+U17B Gold|2026-09-05|11:00 AM|218679|Group Play|NEMP 3|FC Westlake North ECNL RL STXCL B2009/10|LegaciX 09/10|1 - 1||
+U17B Gold|2026-09-05|6:30 PM|218712|Group Play|NEMP 1|LTFC U17B Premier|FC Westlake Central ECNL RL STXCL B2009/10|1 - 0||
+U17B Gold|2026-09-05|6:30 PM|218747|Group Play|NEMP 3|HTX North BU17|FC Westlake North ECNL RL STXCL B2009/10|2 - 0||
+U17B Gold|2026-09-06|2:00 PM|218773|Group Play|NEMP 13|Dynamos N1 STXCL B2010/11|FC Westlake Central ECNL RL STXCL B2009/10|0 - 1||
+U17B Gold|2026-09-06|2:00 PM|218800|Group Play|NEMP 7|Lonestar CTX Red STXCL-WC BU17|FC Westlake North ECNL RL STXCL B2009/10|1 - 2||
+U16B Premier|2026-09-04|8:15 PM|218537|Group Play|NEMP 12|Lonestar ATX Gold NTH B STXCL-WC BU16|FC Westlake ECNL RL B2010/11|0 - 0||
+U16B Premier|2026-09-05|5:00 PM|218584|Group Play|NEMP 11|FC Westlake ECNL RL B2010/11|HTX U16 ECNL RL S|0 - 2||
+U16B Premier|2026-09-06|12:30 PM|218656|Group Play|NEMP 8|Lonestar ATX NTH ECNL RL STXCL B2010/11 Gold A|FC Westlake ECNL RL B2010/11|0 - 3||
+U16B Gold|2026-09-04|8:15 PM|218540|Group Play|NEMP 13|Lonestar ATX White ECNL RL B2010/11|FC Westlake ECNL RL STXCL B2010/11|3 - 0||
+U16B Gold|2026-09-05|5:00 PM|218592|Group Play|NEMP 14|FC Westlake ECNL RL STXCL B2010/11|U16 Academy Division|0 - 2||
+U16B Gold|2026-09-06|11:00 AM|218667|Group Play|NEMP 6|Lonestar ATX N1 B2010/11 Red NTH|FC Westlake ECNL RL STXCL B2010/11|0 - 4||
+U16B Bronze|2026-09-04|6:45 PM|218576|Group Play|NEMP 12|Lonestar CTX Royal BU15|FC Westlake BU16 Blue|1 - 2||
+U16B Bronze|2026-09-05|5:00 PM|218610|Group Play|NEMP 6|Cavalry 11 Blk|FC Westlake BU16 Blue|5 - 1||
+U16B Bronze|2026-09-06|2:00 PM|218621|Group Play|NEMP 12|FC Westlake BU16 Blue|Atletico Dallas Youth TX-C B2010/11 Silver|0 - 0||
+U16B Bronze|2026-09-07|10:00 AM|218566|Final|NEMP 1|Cavalry 11 Blk|FC Westlake BU16 Blue|4 - 1||
+U16G Silver|2026-09-05|9:30 AM|218635|Group Play|T&C 22|Lonestar ATX NTH ECNL RL STXCL G2010/11 Gold|FC Westlake N1 G2010/11 North (TX)|1 - 0||
+U16G Silver|2026-09-05|3:30 PM|218694|Group Play|T&C 26|Lonestar ATX G STH GOLD 2010/2011|FC Westlake N1 G2010/11 North (TX)|1 - 0||
+U16G Silver|2026-09-06|11:00 AM|218744|Group Play|T&C 22|FC Westlake N1 G2010/11 North (TX)|Lockhart United SC 10/11G|1 - 0||
+U16G Gold|2026-09-05|8:00 AM|218602|Group Play|T&C 26|Lonestar ATX ECNL RL STXCL G2010/11 White|FC Westlake North ECNL RL STXCL G2010/11|1 - 1||
+U16G Gold|2026-09-05|3:30 PM|218646|Group Play|Onion Creek Soccer Complex 1|FC Westlake North ECNL RL STXCL G2010/11|SGA N1 G2010/11 (TX)|2 - 2||
+U16G Gold|2026-09-06|12:30 PM|218733|Group Play|T&C 25|Lonestar ATX N1 G2010/11 Red NTH|FC Westlake North ECNL RL STXCL G2010/11|1 - 2||
+U15B Premier|2026-09-05|9:30 AM|218545|Group Play|NEMP 12|FC Westlake ECNL RL B2011/12|Force FC 12/11B White|6 - 0||
+U15B Premier|2026-09-05|5:00 PM|218607|Group Play|NEMP 10|CHALLENGE UNITED ECNL RL B2011/12|FC Westlake ECNL RL B2011/12|1 - 1||
+U15B Premier|2026-09-06|8:00 AM|218682|Group Play|RRMC, TIY Products 2|FC Westlake ECNL RL B2011/12|AHFC U15B Premier RL NW|2 - 0||
+U15B Premier|2026-09-06|3:30 PM|218527|Semifinal|RRMC, TIY Products 2|Lonestar ATX White ECNL RL B2011/12|FC Westlake ECNL RL B2011/12|6 - 7||
+U15B Premier|2026-09-07|10:00 AM|218563|Final|NEMP 13|FC Westlake ECNL RL B2011/12|CHALLENGE UNITED ECNL RL B2011/12|0 - 3||
+U15B Bronze|2026-09-05|12:30 PM|218543|Group Play|NEMP 10|FC Westlake BU15 White|11/12B Gold|1 - 1||
+U15B Bronze|2026-09-05|3:30 PM|218589|Group Play|NEMP 1|FC Westlake BU15 White|LTFC U15B Premier II|0 - 6||
+U15B Bronze|2026-09-06|11:00 AM|218661|Group Play|RRMC, TIY Products 1|Cavalry 13 Blk|FC Westlake BU15 White|0 - 0||
+U15G Silver|2026-09-04|8:15 PM|218578|Group Play|NEMP 14|Lonestar ATX STH ECNL RL STXCL G2011/12 Gold|FC Westlake STXCL WC GU15 Blue|5 - 0||
+U15G Silver|2026-09-05|2:00 PM|218657|Group Play|T&C 26|FC Westlake STXCL WC GU15 Blue|Lonestar ATX N1 G2011/12 Red STH|0 - 5||
+U15G Silver|2026-09-06|9:30 AM|218725|Group Play|T&C 23|FC Westlake STXCL WC GU15 Blue|AHFC U15G Premier W|0 - 2||
+U14B Gold|2026-09-05|8:00 AM|218417|Group Play|NEMP 10|Dynamos ECNL RL STXCL B2012/13|FC Westlake ECNL RL STXCL B2012/13|3 - 2||
+U14B Gold|2026-09-05|3:30 PM|218435|Group Play|NEMP 5|HTX U14 ECNL RL S|FC Westlake ECNL RL STXCL B2012/13|2 - 2||
+U14B Gold|2026-09-06|8:00 AM|218449|Group Play|NEMP 12|FC Westlake ECNL RL STXCL B2012/13|AHFC U14B Premier 1 West|2 - 1||
+U14G Silver|2026-09-05|9:30 AM|218550|Group Play|Williamson County Regional Park 4|U14 Elgin United-Nieves|FC Westlake GU14 White|0 - 1||
+U14G Silver|2026-09-05|5:00 PM|218601|Group Play|Onion Creek Soccer Complex 6|[ TBD - HOLD ]|FC Westlake GU14 White|0 - 1||Forfeit
+U14G Silver|2026-09-06|9:30 AM|218645|Group Play|Onion Creek Soccer Complex 2|FC Westlake GU14 White|Lonestar ATX White NTH STXCL-WC GU14|3 - 0||
+U14G Silver|2026-09-07|10:00 AM|218508|Final|RRMC, TIY Products 2|FC Westlake GU14 White|AHFC U14G Premier W ECNL RL STXCL|0 - 6||
+U13B Gold|2026-09-05|8:00 AM|218368|Group Play|Westcreek 2|SGA U13 MLS Academy Division|FC Westlake North ECNL RL STXCL B2013/14|5 - 0||
+U13B Gold|2026-09-05|1:00 PM|218377|Group Play|Westcreek 2|FC Westlake North ECNL RL STXCL B2013/14|14/15B pre mls next|1 - 0||
+U13B Gold|2026-09-06|11:00 AM|218392|Group Play|RRMC, TIY Products 2|FC Westlake North ECNL RL STXCL B2013/14|HTX North BU13|0 - 4||
+U13B Silver|2026-09-04|8:15 PM|218394|Group Play|RRMC, TIY Products 5|FC Westlake BU13 White|Lonestar ATX White NTH STXCL-WC BU13|1 - 1||
+U13B Silver|2026-09-05|11:00 AM|218378|Group Play|NEMP 7|Boerne SC N1 B2013/14 Red TX|FC Westlake BU13 Gold|3 - 0||
+U13B Silver|2026-09-05|2:00 PM|218416|Group Play|NEMP 12|HTX South Gold BU13|FC Westlake BU13 White|3 - 1||
+U13B Silver|2026-09-05|3:30 PM|218404|Group Play|NEMP 9|FC Westlake BU13 Gold|HTX Catalyst S I BU12|0 - 6||
+U13B Silver|2026-09-06|9:30 AM|218429|Group Play|NEMP 7|FC Westlake BU13 Gold|Dynamos ECNL RL STXCL B2013/14|0 - 7||
+U13B Silver|2026-09-06|11:00 AM|218443|Group Play|NEMP 8|Fuego SC U13B|FC Westlake BU13 White|10 - 0||
+U13B Bronze|2026-09-04|8:00 PM|218388|Group Play|Westcreek 2|Lonestar ATX Silver NTH STXCL-WC BU13|FC Westlake BU13 Black|6 - 1||
+U13B Bronze|2026-09-05|2:00 PM|218418|Group Play|RRMC, TIY Products 4|FC Westlake BU13 Black|AHFC U13B Premier 2 C|0 - 5||
+U13B Bronze|2026-09-06|11:00 AM|218447|Group Play|NEMP 11|FC Westlake BU13 Black|Lonestar CTX Royal STXCL-WC BU13|2 - 0||
+U13G Gold|2026-09-04|6:45 PM|218472|Group Play|RRMC, TIY Products 5|Lonestar ATX ECNL RL STXCL G2013/14 White|FC Westlake Central Pre-ECNL G2014/15 Blue|1 - 0||
+U13G Gold|2026-09-05|3:30 PM|218485|Group Play|Onion Creek Soccer Complex 5|[ TBD - HOLD ]|FC Westlake Central Pre-ECNL G2014/15 Blue|0 - 1||Forfeit
+U13G Gold|2026-09-06|9:30 AM|218497|Group Play|Onion Creek Soccer Complex 5|FC Westlake Central Pre-ECNL G2014/15 Blue|AHFC CENTRAL PREMIER 1 STXCL EC Gu12|3 - 1||
+U13G Silver|2026-09-05|8:00 AM|218494|Group Play|Onion Creek Soccer Complex 1|FIERCE G14 Elite|FC Westlake STXCL WC GU13 Blue|3 - 0||
+U13G Silver|2026-09-05|11:00 AM|218487|Group Play|Onion Creek Soccer Complex 1|13/14 DPL|FC Westlake N1 G2013/14 North (TX)|1 - 3||
+U13G Silver|2026-09-05|3:30 PM|218511|Group Play|T&C 22|Lonestar ATX STH ECNL RL STXCL G2013/14 Gold|FC Westlake STXCL WC GU13 Blue|1 - 0||
+U13G Silver|2026-09-05|5:00 PM|218499|Group Play|Onion Creek Soccer Complex 2|Lonestar ATX Royal NTH STXCL-WC GU13|FC Westlake N1 G2013/14 North (TX)|0 - 5||
+U13G Silver|2026-09-06|11:00 AM|218517|Group Play|T&C 26|FC Westlake N1 G2013/14 North (TX)|AHFC U12G Premier 2 C|5 - 1||
+U13G Silver|2026-09-06|12:30 PM|218533|Group Play|Onion Creek Soccer Complex 5|FC Westlake STXCL WC GU13 Blue|AHFC U13G Premier 1 C|0 - 0||
+U13G Silver|2026-09-07|8:00 AM|218493|Final|RRMC, TIY Products 2|FC Westlake N1 G2013/14 North (TX)|FIERCE G14 Elite|3 - 0||
+U12B Bronze A|2026-09-05|9:30 AM|218290||RRMC, TIY Products 9 N|FC Westlake STXCL WC BU12 White|FC Westlake BU12 Gold|2 - 0||
+U12B Bronze A|2026-09-05|11:00 AM|218298||Old Settlers 5 A|FC Westlake BU12 Gold|Lonestar ATX White NTH STXCL-WC BU12|0 - 4||
+U12B Bronze A|2026-09-06|8:00 AM|218299||Old Settlers 1 B|Lonestar ATX Gold NTH STXCL-WC BU12|FC Westlake BU12 Gold|2 - 3||
+U12B Bronze A|2026-09-06|11:00 AM|218300||Old Settlers 4 B|Lonestar ATX White NTH STXCL-WC BU12|FC Westlake STXCL WC BU12 White|1 - 5||
+U12B Bronze A|2026-09-06|3:30 PM|218301||Old Settlers 1 B|FC Westlake BU12 Gold|Lonestar ATX Royal NTH STXCL-WC BU12|0 - 2||
+U12B Bronze A|2026-09-06|3:30 PM|218303||Old Settlers 1 A|FC Westlake STXCL WC BU12 White|Lonestar ATX Gold NTH STXCL-WC BU12|2 - 1||
+U12B Bronze A|2026-09-07|8:00 AM|218308||Old Settlers 4 B|Lonestar ATX Royal NTH STXCL-WC BU12|FC Westlake STXCL WC BU12 White|0 - 2||
+U12B Silver A|2026-09-05|9:30 AM|218269|Group Play|Westcreek 4 B|FC Westlake Pre-ECNL STXCL B2014/15 North|AHFC U12B Blue NW|13 - 1||
+U12B Silver A|2026-09-05|3:15 PM|218280|Group Play|Westcreek 3 W|GalaxySC RED STXCL WC BU12|FC Westlake Pre-ECNL STXCL B2014/15 North|0 - 3||
+U12B Silver A|2026-09-06|5:00 PM|218287|Group Play|Westcreek 4 A|Lonestar ATX Pre-ECNL STXCL B2014/15 Red NTH|FC Westlake Pre-ECNL STXCL B2014/15 North|2 - 3||
+U12B Silver A|2026-09-07|9:30 AM|218295|Final|Old Settlers 1 B|FC Westlake Pre-ECNL STXCL B2014/15 North|Lonestar ATX Pre-ECNL STXCL B2014/15 Red NW B|2 - 3||
+U12B Bronze C|2026-09-05|9:30 AM|218802|Group Play|Old Settlers 6|FC Westlake BU12 Gray|Lonestar ATX BU12 Capitals STH|4 - 1||
+U12B Bronze C|2026-09-05|11:00 AM|218836|Group Play|Westcreek 3 W|FC Westlake BU12 Black|Lockhart United SC 14/15B|0 - 2||
+U12B Bronze C|2026-09-05|4:45 PM|218841|Group Play|Westcreek 3 E|Lonestar ATX BU12 Longhorns NTH|FC Westlake BU12 Gray|1 - 10||
+U12B Bronze C|2026-09-05|6:15 PM|218850|Group Play|Westcreek 3 W|FC Westlake BU12 Black|Lonestar ATX BU12 Flyers NTH|2 - 0||
+U12B Bronze C|2026-09-06|2:00 PM|218860|Group Play|Westcreek 3 E|Lonestar ATX BU12 Eagles NTH|FC Westlake BU12 Gray|1 - 5||
+U12B Bronze C|2026-09-06|2:00 PM|218867|Group Play|Westcreek 4 A|Lonestar ATX BU12 Rattlers NTH|FC Westlake BU12 Black|2 - 2||
+U12B Bronze C|2026-09-07|11:00 AM|218803|Final|Old Settlers 1 B|FC Westlake BU12 Gray|Lockhart United SC 14/15B|0 - 3||
+U12G Gold|2026-09-05|9:30 AM|218309|Group Play|Old Settlers 5 B|FC Westlake Central Pre-ECNL GU12 White|Challenge STXCL EC G2014/15|1 - 6||
+U12G Gold|2026-09-05|3:15 PM|218314|Group Play|Old Settlers 3 B|2026-27 RISE SC Pre GA U12|FC Westlake Central Pre-ECNL GU12 White|1 - 0||
+U12G Gold|2026-09-06|11:00 AM|218318|Group Play|Old Settlers 2 A|FC Westlake Central Pre-ECNL GU12 White|SGA U12 14/15 Inspire|0 - 4||
+U12G Bronze A|2026-09-05|9:30 AM|218340|Group Play|Old Settlers 3 B|FC Westlake STXCL WC GU12 Central White|Boerne Soccer Club 2014/15G Red|2 - 0||
+U12G Bronze A|2026-09-05|1:45 PM|218350|Group Play|Old Settlers 3 A|AHFC U11G Premier 2 W|FC Westlake STXCL WC GU12 Central White|0 - 5||
+U12G Bronze A|2026-09-06|3:30 PM|218359|Group Play|Old Settlers 3 A|FC Westlake STXCL WC GU12 Central White|Force FC 15/14G White|2 - 2||
+U12G Bronze A|2026-09-07|9:30 AM|218335|Final|Old Settlers 2 A|FC Westlake STXCL WC GU12 Central White|Lonestar ATX Royal STH STXCL-WC GU12|1 - 3||
+U11B Silver|2026-09-04|6:30 PM|218179|Group Play|Westcreek 4 A|Lonestar ATX Pre-ECNL STXCL B2015/16 Red NW B|FC Westlake BU11 Gold|15 - 1||
+U11B Silver|2026-09-05|12:15 PM|218189|Group Play|Old Settlers 1 A|FC Westlake BU11 Gold|SGA 2016B Champions|1 - 8||
+U11B Silver|2026-09-06|8:00 AM|218201|Group Play|Old Settlers 4 A|FC Westlake BU11 Gold|HTX Woodlands Black BU11|2 - 3||
+U11G Silver|2026-09-05|9:30 AM|218232|Group Play|Old Settlers 7|FC Westlake Pre-ECNL GU11 White|Lonestar SAT G16/17 Pre-ECNL Red|1 - 1||
+U11G Silver|2026-09-05|2:00 PM|218238|Group Play|RRMC, TIY Products 10 SE|FC Westlake Pre-ECNL GU11 White|Challenge STXCL EC 2015/16|5 - 0||
+U11G Silver|2026-09-06|2:00 PM|218246|Group Play|RRMC, TIY Products 9 S|Wimberley 15/16 Girls Red|FC Westlake Pre-ECNL GU11 White|1 - 5||
+U11G Silver|2026-09-07|9:30 AM|218235|Final|Old Settlers 4 A|Lonestar ATX Red NW B STXCL-WC GU11 (Pre-ECNL)|FC Westlake Pre-ECNL GU11 White|4 - 4|3 - 2|
+U11G Gold|2026-09-05|9:30 AM|218223|Group Play|Williamson County Regional Park 1 A|AHFC Pre ECNL U10G Blue|FC Westlake Pre-ECNL GU11 Blue|1 - 4||
+U11G Gold|2026-09-05|12:30 PM|218249|Group Play|Westcreek 3 W|FC Westlake Pre-ECNL GU11 Blue|Lonestar ATX Red CEN STXCL-WC GU11 (Pre-ECNL)|0 - 2||
+U11G Gold|2026-09-06|12:30 PM|218267|Group Play|Westcreek 3 E|FC Westlake Pre-ECNL GU11 Blue|2026-27 RISE SC Pre GA U11|1 - 0||
+U11G Bronze A|2026-09-04|6:45 PM|218241|Group Play|RRMC, TIY Products 8 N|FC Westlake Pre-ECNL GU11 Gold|Lonestar ATX GU11 Royal NTH|0 - 1||
+U11G Bronze A|2026-09-04|6:45 PM|218256|Group Play|RRMC, TIY Products 10 SE|FC Westlake Pre-ECNL GU10 Blue|Lonestar ATX White NTH STXCL-WC GU11|1 - 0||
+U11G Bronze A|2026-09-05|11:00 AM|218261|Group Play|Williamson County Regional Park 1 A|15/16G pre-N1|FC Westlake Pre-ECNL GU11 Gold|1 - 2||
+U11G Bronze A|2026-09-05|4:45 PM|218276|Group Play|Old Settlers 6|FC Westlake Pre-ECNL GU10 Blue|Centex Storm U11G|1 - 0||
+U11G Bronze A|2026-09-06|9:30 AM|218306|Group Play|RRMC, TIY Products 9 N|Lonestar ATX Royal STH STXCL-WC GU11|FC Westlake Pre-ECNL GU11 Gold|1 - 3||
+U11G Bronze A|2026-09-06|3:30 PM|218322|Group Play|RRMC, TIY Products 9 S|Challenge Cypress Red STXCL EC GU11|FC Westlake Pre-ECNL GU10 Blue|0 - 1||
+U11G Bronze A|2026-09-07|8:00 AM|218247|Final|Old Settlers 3 B|Lonestar ATX GU11 Royal NTH|FC Westlake Pre-ECNL GU10 Blue|0 - 0|4 - 3|
+U11G Bronze B|2026-09-04|6:30 PM|218734|Group Play|Westcreek 4 B|Lonestar ATX GU11 Rattlers NTH|FC Westlake GU11 Blue|0 - 5||
+U11G Bronze B|2026-09-05|3:15 PM|218778|Group Play|Old Settlers 1 B|FC Westlake GU11 Blue|Lonestar ATX Silver NTH STXCL-WC GU11|1 - 1||
+U11G Bronze B|2026-09-06|9:30 AM|218824|Group Play|RRMC, TIY Products 10 SW|Lonestar ATX Gold NTH STXCL-WC GU11|FC Westlake GU11 Blue|0 - 3||
+U11G Bronze B|2026-09-07|11:00 AM|218716|Final|Old Settlers 3 A|FC Westlake GU11 Blue|Lonestar ATX Silver NTH STXCL-WC GU11|1 - 2||
+U10B Gold|2026-09-05|9:30 AM|218140|Group Play|RRMC, TIY Products 7 S|HTX Catalyst SW BU10|FC Westlake Pre-ECNL STXCL B2016/17 Blue|2 - 2||
+U10B Gold|2026-09-05|6:30 PM|218159|Group Play|RRMC, TIY Products 8 S|FC Westlake Pre-ECNL STXCL B2016/17 Blue|HTX Catalyst N BU10|8 - 1||
+U10B Gold|2026-09-06|3:30 PM|218173|Group Play|RRMC, TIY Products 8 S|HTX Catalyst NW BU10|FC Westlake Pre-ECNL STXCL B2016/17 Blue|2 - 6||
+U10B Gold|2026-09-07|10:30 AM|218135|Final|RRMC, TIY Products 7 S|FC Westlake Pre-ECNL STXCL B2016/17 Blue|HTX Catalyst N BU10|5 - 1||
+U10B Silver|2026-09-05|2:00 PM|218158|Group Play|RRMC, TIY Products 7 S|FC Westlake Pre-ECNL STXCL B2016/17 White|16/17 Boys Blue II|5 - 4||
+U10B Silver|2026-09-05|8:00 PM|218172|Group Play|RRMC, TIY Products 8 N|FC Westlake Pre-ECNL STXCL B2016/17 White|Lonestar ATX Pre-ECNL STXCL B2016/17 Red STH B|0 - 4||
+U10B Silver|2026-09-06|2:00 PM|218217|Group Play|RRMC, TIY Products 8 N|Lonestar ATX Pre-ECNL STXCL B2016/17 Red NTH A|FC Westlake Pre-ECNL STXCL B2016/17 White|4 - 2||
+U9 Boys|2026-09-05|9:30 AM|218133|Group Play|RRMC, TIY Products 7 N|FC Westlake BU9 Elite Blue|SGA 17-18B Champions|28 - 1||
+U9 Boys|2026-09-05|12:30 PM|218132|Group Play|RRMC, TIY Products 8 S|FC Westlake BU9 Elite White|Cavalry 18|10 - 0||
+U9 Boys|2026-09-05|3:30 PM|218136|Group Play|RRMC, TIY Products 7 S|Lonestar ATX JA Poland Boys|FC Westlake BU9 Elite White|1 - 0||
+U9 Boys|2026-09-05|5:00 PM|218139|Group Play|RRMC, TIY Products 7 N|Cavalry 18|FC Westlake BU9 Elite Blue|0 - 15||
+U9 Boys|2026-09-06|9:30 AM|218165|Group Play|RRMC, TIY Products 7 S|FC Westlake BU9 Elite White|SGA 17-18B Champions|13 - 1||
+U9 Boys|2026-09-06|11:00 AM|218156|Group Play|RRMC, TIY Products 8 N|FC Westlake BU9 Elite Blue|Lonestar ATX JA Poland Boys|7 - 2||
+U9 Boys|2026-09-07|9:00 AM|218131|Final|RRMC, TIY Products 7 N|Lonestar ATX JA Poland Boys|FC Westlake BU9 Elite Blue|2 - 3||
+U10B Bronze|2026-09-05|9:30 AM|218143|Group Play|RRMC, TIY Products 8 S|FC Westlake Pre-ECNL STXCL B2016/17 Gold|SGA 2018B Premier|3 - 7||
+U10B Bronze|2026-09-05|5:00 PM|218146|Group Play|RRMC, TIY Products 8 N|Elgin united|FC Westlake Pre-ECNL STXCL B2016/17 Gold|0 - 3||
+U10B Bronze|2026-09-06|9:30 AM|218153|Group Play|RRMC, TIY Products 8 N|FC Westlake Pre-ECNL STXCL B2016/17 Gold|Cavalry 17|5 - 1||
+U9/U10G|2026-09-05|8:00 AM|218162|Group Play|RRMC, TIY Products 8 N|FC Westlake Pre-ECNL GU10 White|FC Dallas Kovarik 18G|1 - 0||
+U9/U10G|2026-09-05|9:30 AM|218167|Group Play|RRMC, TIY Products 8 N|FC Westlake Pre-ECNL GU9|Lonestar ATX U9 Girls|0 - 3||
+U9/U10G|2026-09-05|2:00 PM|218178|Group Play|RRMC, TIY Products 8 N|FC Dallas Kovarik 18G|FC Westlake Pre-ECNL GU9|0 - 1||
+U9/U10G|2026-09-05|3:30 PM|218196|Group Play|RRMC, TIY Products 8 N|Flyers 17|FC Westlake Pre-ECNL GU10 White|0 - 16||
+U9/U10G|2026-09-06|11:00 AM|218211|Group Play|RRMC, TIY Products 8 S|FC Westlake Pre-ECNL GU10 White|Lonestar ATX U9 Girls|4 - 1||
+U9/U10G|2026-09-06|12:30 PM|218221|Group Play|RRMC, TIY Products 7 N|FC Westlake Pre-ECNL GU9|Flyers 17|10 - 0||
+U9/U10G|2026-09-07|9:00 AM|218160|Final|RRMC, TIY Products 7 S|FC Westlake Pre-ECNL GU10 White|SGA 17/18G Premier|2 - 2|0 - 2|
