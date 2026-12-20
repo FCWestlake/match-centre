@@ -148,7 +148,8 @@
    17904,
    17905,
    17906
-  ]
+  ],
+  "seasonComplete": true
  },
  "pending": {
   "tournaments": "Use PlayMetrics team calendars only to discover events; read results from each event's own site"

@@ -206,6 +206,7 @@ const jobs = { tgs, athleteone, gotsport, ctx, events };
 let failed = 0;
 for (const [k, fn] of Object.entries(jobs)) {
   if (which.length && !which.includes(k)) continue;
+  if (k === 'ctx' && CFG.ctx.seasonComplete && !which.includes('ctx')) { console.log('ctx: fall season complete, skipped'); continue; }
   try { await fn(); } catch (e) { failed++; console.error(k, 'FAILED:', e.message); }
 }
 process.exitCode = failed ? 2 : 0;
