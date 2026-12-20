@@ -58,7 +58,7 @@ def _matches(s):
 def load(raw_dir):
     raw = Path(raw_dir)
     divs = []
-    for line in (raw / "tgs.txt").read_text().strip().split("\n"):
+    for line in filter(None, (raw / "tgs.txt").read_text().strip().split("\n")):
         code, age, teams, ms = line.split("|")
         league, g, title = LEAGUES[code]
         divs.append({
@@ -67,7 +67,7 @@ def load(raw_dir):
             "teams": [{"name": t, "district": None} for t in teams.split(";")],
             "matches": _matches(ms),
         })
-    for line in (raw / "gs.txt").read_text().strip().split("\n"):
+    for line in filter(None, (raw / "gs.txt").read_text().strip().split("\n")):
         code, gname, teams, ms = line.split("|")
         league, _, title = LEAGUES[code]
         g = "G" if gname.startswith("Girls") else "B"
@@ -85,7 +85,7 @@ def load(raw_dir):
         })
     ao = raw / "athleteone.txt"
     if ao.exists():
-        for line in ao.read_text().strip().split("\n"):
+        for line in filter(None, ao.read_text().strip().split("\n")):
             code, age, flight, teams, ms = line.split("|")
             league, g, title = LEAGUES[code]
             dist = "West" if flight.upper().startswith("WEST") else ("East" if flight.upper().startswith("EAST") else None)
@@ -99,7 +99,7 @@ def load(raw_dir):
             })
     ctx = raw / "ctx.txt"
     if ctx.exists():
-        for line in ctx.read_text().strip().split("\n"):
+        for line in filter(None, ctx.read_text().strip().split("\n")):
             code, dname, tier, teams, ms = line.split("|")
             head, _, bracket = dname.partition(" CTX ")
             g = head[0]; age = "U" + head[2:].split("/")[0].replace("U", "")

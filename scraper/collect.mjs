@@ -47,6 +47,7 @@ async function tgs() {
       await sleep(400);
     }
   }
+  if (!lines.length) throw new Error('tgs.txt: nothing read; keeping previous data');
   writeFileSync(new URL('tgs.txt', OUT), lines.join('\n') + '\n');
   console.log('tgs', lines.length);
 }
@@ -71,6 +72,7 @@ async function athleteone() {
       }
     }
   }
+  if (!lines.length) throw new Error('athleteone.txt: nothing read; keeping previous data');
   writeFileSync(new URL('athleteone.txt', OUT), lines.join('\n') + '\n');
   console.log('athleteone', lines.length);
 }
@@ -107,6 +109,7 @@ async function gotsport() {
       await sleep(800);
     }
   }
+  if (!lines.length) throw new Error('gs.txt: nothing read; keeping previous data');
   writeFileSync(new URL('gs.txt', OUT), lines.join('\n') + '\n');
   console.log('gotsport', lines.length);
 }
@@ -115,12 +118,14 @@ async function gotsport() {
 // Pages are rendered client-side, so this uses Playwright (`npm i playwright && npx playwright install chromium`).
 async function ctx() {
   const { chromium } = await import('playwright');
-  const C = CFG.ctx; const browser = await chromium.launch(); const page = await browser.newPage();
+  const C = CFG.ctx; const browser = await chromium.launch(); const page = await browser.newPage({ userAgent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 FCWestlakeMatchCentre/1.0' });
   const lines = [];
   try {
     for (const id of C.divisions) {
-      await page.goto(`https://playmetricssports.com/g/leagues/${C.league}/divisions/${id}/division_view.html`, { waitUntil: 'networkidle' });
-      await page.waitForTimeout(1500);
+      await page.goto(`https://playmetricssports.com/g/leagues/${C.league}/divisions/${id}/division_view.html`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+      try { await page.waitForFunction(() => /#\d+ [A-Z][a-z]{2} \d+/.test(document.body.innerText), null, { timeout: 30000 }); }
+      catch { throw new Error(`CTX division ${id}: page never showed its games (blocked or slow); keeping previous data. Page began: ${(await page.evaluate(() => document.body.innerText)).slice(0, 200).replace(/\s+/g, ' ')}`); }
+      await page.waitForTimeout(1000);
       const text = await page.evaluate(() => document.body.innerText);
       const L = text.split('\n').map(s => s.trim()).filter(Boolean);
       const k = L.findIndex(l => /^CTX Premier League - /.test(l));
@@ -145,6 +150,7 @@ async function ctx() {
       if (ms.length) lines.push(`CTX|${L[k + 1]}|${L[k + 2]}|${tl.join(';')}|${ms.join(',')}`);
     }
   } finally { await browser.close(); }
+  if (lines.length !== C.divisions.length) throw new Error(`CTX: only ${lines.length} of ${C.divisions.length} divisions read; keeping previous data`);
   writeFileSync(new URL('ctx.txt', OUT), lines.join('\n') + '\n');
   console.log('ctx', lines.length);
 }
