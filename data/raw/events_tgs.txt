@@ -1,3 +1,55 @@
+4255|2026-08-22T15:00|G|U12G - 9V9 (AUG 1, 2014 - JULY 31, 2015)|Aggieland||Challenge Pre-ECNL G2015/16 East|FC Westlake  - STXCL WC GU12 ELITE NORTH|0|7|||Veteran Park
+4255|2026-08-23T09:45|G|U12G - 9V9 (AUG 1, 2014 - JULY 31, 2015)|Aggieland||Challenge Cypress STXCL GU11|FC Westlake  - STXCL WC GU12 ELITE NORTH|1|4|||Veteran Park
+4255|2026-08-22T08:00|G|U13-U19|Aggieland||FC Westlake White ECNL RL G2013/14|AHFC CENTRAL ECNL RL STXCL G2014/13 1|0|4|||Bachmann Park
+4255|2026-08-22T08:00|G|U13-U19|Aggieland||Sting Black ECNL G2012/13|FC Westlake Blue ECNL RL G2011/12|6|1|||Veteran Park
+4255|2026-08-22T08:00|G|U13-U19|Aggieland||Challenge ECNL RL STXCL G2014/15|FC Westlake North ECNL RL STXCL G2014/15|1|0|||Veteran Park
+4255|2026-08-22T08:00|G|U13-U19|Aggieland||FC Westlake White ECNL RL G2011/12|Challenge Aggieland ECNL RL STXCL G2011/12|0|1|||Veteran Park
+4255|2026-08-22T09:45|G|U13-U19|Aggieland||FC Westlake Blue ECNL RL G2013/14|Challenge ECNL RL G2013/14|0|3|||Bachmann Park
+4255|2026-08-22T09:45|G|U13-U19|Aggieland||Sting Black ECNL G2011/12|FC Westlake Blue ECNL RL G2010/11|2|0|||Veteran Park
+4255|2026-08-22T09:45|G|U13-U19|Aggieland||FC Westlake ECNL G2012/13|Sting Black ECNL RL G2011/12|0|1|||Veteran Park
+4255|2026-08-22T11:30|G|U13-U19|Aggieland||Challenge Aggieland ECNL RL STXCL G2013/14|FC Westlake ECNL RL STXCL G2013/14|3|0|||Bachmann Park
+4255|2026-08-22T11:30|G|U13-U19|Aggieland||Sting Black ECNL G2010/11|FC Westlake Blue ECNL RL G2009/10|2|0|||Veteran Park
+4255|2026-08-22T11:30|G|U13-U19|Aggieland||Dallas Texans - Dallas Texans U19 RL2|FC Westlake White ECNL RL G2008/09|3|0|||Veteran Park
+4255|2026-08-22T11:30|G|U13-U19|Aggieland||FC Westlake ECNL G2013/14|Sting Black ECNL RL G2012/13|1|1|||Veteran Park
+4255|2026-08-22T11:30|G|U13-U19|Aggieland||Sting Black ECNL G2013/14|FC Westlake Blue ECNL RL G2012/13|7|0|||Veteran Park
+4255|2026-08-22T11:30|G|U13-U19|Aggieland||Challenge ECNL RL STXCL G2010/11|FC Westlake North ECNL RL STXCL G2010/11|3|1|||Veteran Park
+4255|2026-08-22T13:15|G|U13-U19|Aggieland||DKSC ECNL RL G2012/13|FC Westlake White ECNL RL G2012/13|1|2|||Veteran Park
+4255|2026-08-22T13:15|G|U13-U19|Aggieland||FC Westlake ECNL RL STXCL G2011/12|Albion Hurricanes FC - Prem 2 RL U15G|0|3|||Veteran Park
+4255|2026-08-22T13:15|G|U13-U19|Aggieland||FC Westlake ECNL G2011/12|Sting Royal ECNL RL G2010/11|3|2|||Veteran Park
+4255|2026-08-22T13:15|G|U13-U19|Aggieland||FC Westlake ECNL G2008/09|Challenge SC ECNL G2009/10|4|1|||Veteran Park
+4255|2026-08-22T13:15|G|U13-U19|Aggieland||Dallas Texans ECNL RL NTX G11|FC Westlake White ECNL RL G2010/11|1|2|||Veteran Park
+4255|2026-08-22T15:00|G|U13-U19|Aggieland||FC Westlake White ECNL RL G2009/10|San Antonio City SC - U17GA|1|4|||Veteran Park
+4255|2026-08-22T15:00|G|U13-U19|Aggieland||Challenge East ECNL RL STXCL G2008/09|FC Westlake  - N1 G2009/10 (TX)|0|0|||Veteran Park
+4255|2026-08-22T15:00|G|U13-U19|Aggieland||FC Westlake ECNL G2010/11|Sting Black ECNL RL G2009/10|5|0|||Veteran Park
+4255|2026-08-22T15:00|G|U13-U19|Aggieland||AHFC CENTRAL ECNL RL STXCL G2011/10|FC Westlake Central ECNL RL STXCL G2010/11|4|0|||Veteran Park
+4255|2026-08-22T16:45|G|U13-U19|Aggieland||Dallas Texans ECNL G2009/10|FC Westlake Blue ECNL RL G2008/09|4|3|||Veteran Park
+4255|2026-08-22T16:45|G|U13-U19|Aggieland||Albion SC Dallas - GU14 Aspire|FC Westlake ECNL RL STXCL G2012/13|||||Veteran Park
+4255|2026-08-22T16:45|G|U13-U19|Aggieland||FC Westlake ECNL G2009/10|Sting Black ECNL RL G2008/09|||||Veteran Park
+4255|2026-08-23T08:00|G|U13-U19|Aggieland||FC Westlake Blue ECNL RL G2013/14|RISE SC - GA 13/14|1|3|||Bachmann Park
+4255|2026-08-23T08:00|G|U13-U19|Aggieland||FC Westlake White ECNL RL G2012/13|Challenge ECNL RL G2012/13|0|3|||Veteran Park
+4255|2026-08-23T08:00|G|U13-U19|Aggieland||Albion SC Dallas - GU12 Inspire|FC Westlake North ECNL RL STXCL G2014/15|0|4|||Veteran Park
+4255|2026-08-23T08:00|G|U13-U19|Aggieland||FC Westlake ECNL G2013/14|DKSC ECNL RL G2012/13|1|0|||Veteran Park
+4255|2026-08-23T09:45|G|U13-U19|Aggieland||Challenge East ECNL RL STXCL G2011/12|FC Westlake ECNL RL STXCL G2011/12|2|2|||Bachmann Park
+4255|2026-08-23T09:45|G|U13-U19|Aggieland||FC Westlake White ECNL RL G2013/14|Albion SC Dallas - GU13 Aspire|2|3|||Veteran Park
+4255|2026-08-23T09:45|G|U13-U19|Aggieland||FC Westlake Central ECNL RL STXCL G2010/11|Dynamos ECNL RL STXCL G2010/11|1|2|||Veteran Park
+4255|2026-08-23T09:45|G|U13-U19|Aggieland||AHFC ECNL G2013/14|FC Westlake Blue ECNL RL G2012/13|3|3|||Veteran Park
+4255|2026-08-23T09:45|G|U13-U19|Aggieland||FC Westlake ECNL G2012/13|Sting Royal ECNL G2012/13|1|1|||Veteran Park
+4255|2026-08-23T11:30|G|U13-U19|Aggieland||FC Westlake ECNL RL STXCL G2012/13|Sting Royal ECNL RL NTX G2012/13|0|6|||Bachmann Park
+4255|2026-08-23T11:30|G|U13-U19|Aggieland||AHFC ECNL G2012/13|FC Westlake Blue ECNL RL G2011/12|1|1|||Veteran Park
+4255|2026-08-23T11:30|G|U13-U19|Aggieland||Challenge SC ECNL G2010/11|FC Westlake Blue ECNL RL G2009/10|1|1|||Veteran Park
+4255|2026-08-23T13:15|G|U13-U19|Aggieland||AHFC ECNL G2009/10|FC Westlake ECNL G2008/09|||||Veteran Park
+4255|2026-08-23T13:15|G|U13-U19|Aggieland||FC Westlake ECNL G2011/12|DKSC ECNL RL G2010/11|||||Veteran Park
+4255|2026-08-23T13:15|G|U13-U19|Aggieland||Sting Black ECNL RL G2008/09|FC Westlake Blue ECNL RL G2008/09|||||Veteran Park
+4255|2026-08-23T15:00|G|U13-U19|Aggieland||FC Westlake ECNL RL STXCL G2013/14|Sting Black ECNL RL NTX G2013/14|0|7|||Bachmann Park
+4255|2026-08-23T15:00|G|U13-U19|Aggieland||Dynamos ECNL RL STXCL G2011/12|FC Westlake White ECNL RL G2011/12|||||Veteran Park
+4255|2026-08-23T15:00|G|U13-U19|Aggieland||FC Westlake North ECNL RL STXCL G2010/11|San Antonio City SC - 10/11G Aspire|||||Veteran Park
+4255|2026-08-23T15:00|G|U13-U19|Aggieland||FC Westlake White ECNL RL G2010/11|AHFC ECNL RL G2010/11|||||Veteran Park
+4255|2026-08-23T15:00|G|U13-U19|Aggieland||FC Westlake ECNL G2009/10|Sting Black ECNL G2008/09|||||Veteran Park
+4255|2026-08-23T15:00|G|U13-U19|Aggieland||FC Westlake ECNL G2010/11|RISE SC - GA 09/10|||||Veteran Park
+4255|2026-08-23T15:00|G|U13-U19|Aggieland||San Antonio City SC - 08/09G Aspire|FC Westlake  - N1 G2009/10 (TX)|||||Veteran Park
+4255|2026-08-23T16:45|G|U13-U19|Aggieland||FC Westlake White ECNL RL G2008/09|AHFC ECNL RL G2009/10|||||Veteran Park
+4255|2026-08-23T16:45|G|U13-U19|Aggieland||FC Westlake White ECNL RL G2009/10|AHFC CENTRAL ECNL RL STXCL G2009/08|||||Veteran Park
+4255|2026-08-23T16:45|G|U13-U19|Aggieland||Challenge ECNL RL G2010/11|FC Westlake Blue ECNL RL G2010/11|||||Veteran Park
 4399|2026-10-10T08:00|G|GU13|Open Cup|47199|Lonestar SAT ECNL RL STXCL G2013/14|FC Westlake  - N1 G2013/14 North (TX)|1|3|||Round Rock Multipurpose Complex
 4399|2026-10-10T15:30|G|GU13|Open Cup|47199|Lonestar ATX ECNL RL STXCL G2013/14 Red|FC Westlake  - N1 G2013/14 North (TX)|4|0|||Round Rock Multipurpose Complex
 4399|2026-10-11T11:00|G|GU13|Open Cup|47199|FC Westlake  - N1 G2013/14 North (TX)|AHFC CENTRAL ECNL RL STXCL G2014/13 1|0|2|||Round Rock Multipurpose Complex
