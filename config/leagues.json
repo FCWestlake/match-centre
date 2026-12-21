@@ -287,10 +287,17 @@
    "place": "Lakewood Ranch, FL",
    "dates": "Jan 9\u201311, 2027",
    "groups": false
+  },
+  "4255": {
+   "name": "Aggieland Preseason Girls",
+   "kind": "showcase",
+   "place": "Veterans Park & Bachmann Park, College Station, TX",
+   "dates": "Aug 22\u201323, 2026",
+   "groups": false
   }
  },
  "tgsEventScan": {
-  "from": 4380,
+  "from": 4150,
   "to": 4600,
   "skip": [
    4260,

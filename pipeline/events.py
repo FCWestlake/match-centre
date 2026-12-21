@@ -56,8 +56,6 @@ PM_EVENTS = [
 
 # Events found on team calendars in PlayMetrics but not yet matched to a published event page.
 UNVERIFIED = [
-    {"name": "Dallas-area preseason girls event", "dates": "Aug 22–23, 2026", "place": "Veterans Park / Bachman Lake, Dallas area",
-     "note": "Found on team calendars; the event's own results page has not been identified yet, so no scores are shown."},
     {"name": "Schertz Labor Day event", "dates": "Sep 5–7, 2026", "place": "Lions Pride Park, Schertz, TX",
      "note": "STXCL WC GU11/GU12 teams. Event page not identified yet; scores not shown."},
     {"name": "Plano girls event", "dates": "Nov 20–22, 2026", "place": "Russell Creek & Carpenter Park, Plano, TX",
